@@ -347,6 +347,27 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
+// Port taken: usually Threadweaver itself is already running in another window.
+server.on('error', (err) => {
+  if (err.code !== 'EADDRINUSE') throw err;
+  const url = `http://localhost:${config.port}`;
+  http
+    .get(`http://127.0.0.1:${config.port}/api/status`, (r) => {
+      r.resume();
+      const ours = r.statusCode === 200 || r.statusCode === 401;
+      console.log(
+        ours
+          ? `\n  Threadweaver is already running. Open ${url} in your browser.\n  (Only one copy can run at a time. Close the other Threadweaver window first if you want to restart it.)\n`
+          : `\n  Port ${config.port} is used by another program.\n  Change "port" in config.json (for example to ${config.port + 1}) and start again.\n`
+      );
+      process.exit(ours ? 0 : 1);
+    })
+    .on('error', () => {
+      console.log(`\n  Port ${config.port} is used by another program.\n  Change "port" in config.json (for example to ${config.port + 1}) and start again.\n`);
+      process.exit(1);
+    });
+});
+
 server.listen(config.port, config.host, () => {
   const ips = Object.values(os.networkInterfaces())
     .flat()
