@@ -1,0 +1,2564 @@
+[
+ {
+  "id": "knack-acrobatic-recovery-acrobatic-defense",
+  "name": "Acrobatic Recovery",
+  "talent": "Acrobatic Defense",
+  "talentIds": [
+   "acrobatic-defense"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Simple",
+  "strain": "3",
+  "skillUse": "No",
+  "description": "As a fluid part of their movement, the adept quickly leaps to their feet. The adept may use this knack in place of Dexterity for the Jumping Up combat option. If the Acrobatic Defense test is successful, the adept stands up as part of the Simple action. The strain cost includes the cost for performing this option. The normal rules for Jumping Up apply.",
+  "source": "C77"
+ },
+ {
+  "id": "knack-acrobatic-strike-acrobatic-defense",
+  "name": "Acrobatic Strike",
+  "talent": "Acrobatic Defense",
+  "talentIds": [
+   "acrobatic-defense"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Simple",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept flips, spins, somersaults, or performs similar acrobatic maneuvers aggressively, making their attacks come from unexpected directions. They must be able to move and have sufficient space to maneuver in. The adept makes an Acrobatic Strike test against the highest Physical Defense of any opponents in close combat range (2 yards). Each success gives the adept a +2 bonus to the next close combat Attack test against each affected target until the end of the round. If the adept is knocked down or otherwise finds their movement restricted, they lose this bonus.",
+  "source": "C78"
+ },
+ {
+  "id": "knack-control-the-tempo-acrobatic-defense",
+  "name": "Control the Tempo",
+  "talent": "Acrobatic Defense",
+  "talentIds": [
+   "acrobatic-defense"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Simple",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept knows how to get the most from every movement in close combat, sacrificing offense in the process. If the adept is using Defensive Stance, they may apply bonuses from Control the Tempo and Defensive Stance to active defense tests from adjacent opponents' attacks that target Physical Defense (e.g. Avoid Blow and Riposte). This knack may be combined with other Acrobatic Defense knacks.",
+  "source": "C78"
+ },
+ {
+  "id": "knack-deny-terrain-acrobatic-defense",
+  "name": "Deny Terrain",
+  "talent": "Acrobatic Defense",
+  "talentIds": [
+   "acrobatic-defense"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Simple",
+  "strain": "3",
+  "skillUse": "No",
+  "description": "The adept flips, spins, somersaults, or performs similar acrobatic maneuvers, harrying their opponents and reducing their ability to move. The adept must have sufficient space to maneuver and move and use the Defensive Stance combat option and makes a Deny Terrain test against the highest Physical Defense of all adjacent opponents. Each success either reduces the Movement Rate of each affected target by 4 or the opponent is Harried until the end of the round. Targets choose their condition. If the adept is knocked down or otherwise finds their movement restricted, the effect ends.",
+  "source": "C78"
+ },
+ {
+  "id": "knack-air-legs-air-sailing",
+  "name": "Air Legs",
+  "talent": "Air Sailing",
+  "talentIds": [
+   "air-sailing"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Free",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept keeps their footing in treacherous conditions while on an airship by making an Air Legs test in place of a Dexterity test to avoid falling off the airship or in other similar situations \"aboard ship\" that require a Dexterity test. This knack cannot be used when the adept is on \"dry land.\"",
+  "source": "C79"
+ },
+ {
+  "id": "knack-pilot-boat-air-sailing",
+  "name": "Pilot Boat",
+  "talent": "Air Sailing",
+  "talentIds": [
+   "air-sailing"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "NA",
+  "description": "As the skill, Player's Guide, p. 199.",
+  "source": "C79"
+ },
+ {
+  "id": "knack-sailing-air-sailing",
+  "name": "Sailing",
+  "talent": "Air Sailing",
+  "talentIds": [
+   "air-sailing"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "NA",
+  "description": "As the skill, Player's Guide, p. 199.",
+  "source": "C79"
+ },
+ {
+  "id": "knack-heal-animal-companion-animal-bond",
+  "name": "Heal Animal Companion",
+  "talent": "Animal Bond",
+  "talentIds": [
+   "animal-bond"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+TOU",
+  "attribute": "TOU",
+  "action": "Standard",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept heals a Loyal animal companion, spending one of the adept's Recovery tests to make a Heal Animal Companion test, and reducing the animal's Current Damage by the result. This knack costs a Recovery test, but is not a Recovery test, and can only be used once per day per animal.",
+  "source": "C79"
+ },
+ {
+  "id": "knack-animal-handling-animal-training",
+  "name": "Animal Handling",
+  "talent": "Animal Training",
+  "talentIds": [
+   "animal-training"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "None",
+  "step": "Rank+WIL",
+  "attribute": "WIL",
+  "action": "Standard",
+  "strain": "0",
+  "skillUse": "NA",
+  "description": "As the skill, Player's Guide, p. 192.",
+  "source": "C79"
+ },
+ {
+  "id": "knack-anticipate-movement-anticipate-blow",
+  "name": "Anticipate Movement",
+  "talent": "Anticipate Blow",
+  "talentIds": [
+   "anticipate-blow"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Simple",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept anticipates any movements their target intends to make, and heads them off. The adept must have a higher Initiative result than their target, and makes an Anticipate Movement test against the target's Mystic Defense. Each success reduces the target's Movement Rate by 4 until the end of the round. If the target does move, the adept may move with the target as a Free action, intercepting them before they reach their objective, until the end of the round. This does not allow the adept to move beyond their Movement Rate.",
+  "source": "C80"
+ },
+ {
+  "id": "knack-anticipate-spell-anticipate-blow",
+  "name": "Anticipate Spell",
+  "talent": "Anticipate Blow",
+  "talentIds": [
+   "anticipate-blow"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Simple",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept anticipates mystic attacks made against them, making them more difficult to target astrally. The adept must have a higher Initiative result than their target, and makes an Anticipate Spell test against the target's Mystic Defense. Each success adds +2 to their Mystic Defense against the target until the end of the round. The adept also gains +2 per success to the first Attack or Spellcasting test they make against the target, who may be the only target of the test. The adept can use this knack a number of times equal to their Anticipate Blow rank each round. Anticipate Blow or any associated knacks may not be used for other purposes this round.",
+  "source": "C80"
+ },
+ {
+  "id": "knack-foresee-aggression-anticipate-blow",
+  "name": "Foresee Aggression",
+  "talent": "Anticipate Blow",
+  "talentIds": [
+   "anticipate-blow"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Simple",
+  "strain": "3",
+  "skillUse": "No",
+  "description": "The adept uses their knowledge of the future to improve their defenses, eschewing any offensive benefits. If the adept is using Defensive Stance, they may apply bonuses from Foresee Aggression and Defensive Stance to active defense tests (e.g. Avoid Blow, Riposte, and Steel Thought) against effects from opponents successfully targeted by Foresee Aggression. The adept does not gain bonuses to Attack tests. This knack may be combined with other Anticipate Blow knacks.",
+  "source": "C80"
+ },
+ {
+  "id": "knack-take-the-hit-anticipate-blow",
+  "name": "Take the Hit",
+  "talent": "Anticipate Blow",
+  "talentIds": [
+   "anticipate-blow"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "Warrior 5, Swordmaster 6, Scout 8",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Simple",
+  "strain": "2+ (Special)",
+  "skillUse": "No",
+  "description": "The adept uses their heightened awareness and prescience to protect an ally against their opponents. When Take the Hit is successfully used, the adept may select an adjacent ally; only one ally may be selected each round. When the ally is targeted by an opponent's attack that affects Physical Defense, the adept may spend 2 Strain to change the target of the attack to the adept. The adept must successfully use Take the Hit against the opponent and the ally must be adjacent to the adept to use this effect.",
+  "source": "C81"
+ },
+ {
+  "id": "knack-arcane-curses-special-maneuver-arcane-mutterings",
+  "name": "Arcane Curses [Special Maneuver]",
+  "talent": "Arcane Mutterings",
+  "talentIds": [
+   "arcane-mutterings"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Arcane Curses (Adept, Arcane Mutterings): For 1 Strain, the adept can spend two additional successes on an Arcane Mutterings test to maintain the effect without concentration.",
+  "source": "C81"
+ },
+ {
+  "id": "knack-jinx-arcane-mutterings",
+  "name": "Jinx",
+  "talent": "Arcane Mutterings",
+  "talentIds": [
+   "arcane-mutterings"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Simple",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept shouts a dire warning or arcane-sounding curse against an opponent, suggesting an impending misfortune occurring, then makes a Jinx test against the target's Social Defense. If successful, the target, fearful of the curse, is forced to concentrate on avoiding the suggested outcome and is Harried until the end of the round. Due to the disconcerting nature of this knack, this penalty also applies to the targets' Social Defense. This knack may be used during combat.",
+  "source": "C81"
+ },
+ {
+  "id": "knack-mobile-interference-astral-interference",
+  "name": "Mobile Interference",
+  "talent": "Astral Interference",
+  "talentIds": [
+   "astral-interference"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+WIL",
+  "attribute": "WIL",
+  "action": "Standard",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept has learned how to anchor their astral interference not to a location, but to their own pattern. The field of increased astral noise is not stationary, but instead moves with the adept, keeping them in the center of the effect.",
+  "source": "C82"
+ },
+ {
+  "id": "knack-push-against-the-horror-astral-interference",
+  "name": "Push Against the Horror",
+  "talent": "Astral Interference",
+  "talentIds": [
+   "astral-interference"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "Nethermancer 7",
+  "step": "Rank+WIL",
+  "attribute": "WIL",
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept knows how to increase their astral interference to include Horrors. The field of increased astral noise also affects any powers used by Horrors and Horror constructs which require tests.",
+  "source": "C82"
+ },
+ {
+  "id": "knack-arrow-cutting-special-maneuver-avoid-blow",
+  "name": "Arrow Cutting [Special Maneuver]",
+  "talent": "Avoid Blow",
+  "talentIds": [
+   "avoid-blow"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Melee Weapons Rank 5, Unarmed Combat Rank 5",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Arrow Cutting (Adept, Avoid Blow): The adept can spend an additional success on an Avoid Blow test to deflect the missile fired at them in such a way as to render it useless. This doesn't require the adept to be using a weapon.",
+  "source": "C82"
+ },
+ {
+  "id": "knack-roll-with-the-punches-avoid-blow",
+  "name": "Roll With the Punches",
+  "talent": "Avoid Blow",
+  "talentIds": [
+   "avoid-blow"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Free",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "Instead of making an Avoid Blow test, the adept reduces the successes on a successful Attack test against which Avoid Blow can be applied by one. This cannot reduce an attack below two successes.",
+  "source": "C82"
+ },
+ {
+  "id": "knack-redirect-attack-special-maneuver-avoid-blow",
+  "name": "Redirect Attack [Special Maneuver]",
+  "talent": "Avoid Blow",
+  "talentIds": [
+   "avoid-blow"
+  ],
+  "requirements": "",
+  "minRank": null,
+  "restrictions": "None",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Rank 8 Redirect Attack (Adept, Avoid Blow): For 2 Strain, the adept can spend two additional successes on an Avoid Blow test to take advantage of the close quarters and surrounding chaos to redirect the close combat attack to a different opponent in close combat with the adept, using the original Attack test result with a -5 penalty. There must be at least four opponents in close combat with the adept to use this special maneuver. This special maneuver may only be used once per round.",
+  "source": "C83"
+ },
+ {
+  "id": "knack-lip-reading-awareness",
+  "name": "Lip Reading",
+  "talent": "Awareness",
+  "talentIds": [
+   "awareness"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "Yes (Novice)",
+  "description": "The adept eavesdrops on a conversation by watching the target character's lips move and making a Lip Reading test against the target's Social Defense. If successful, they are able to read what the speaker is saying for a number of minutes equal to the test result, as long as they can see the target's lips. The adept must be able to understand the language being spoken to make sense of the conversation. If they don't, the adept can phonetically sound out what the target is saying, allowing someone nearby who can understand the language to translate for them.",
+  "source": "C83"
+ },
+ {
+  "id": "knack-intimidating-bellow-battle-bellow",
+  "name": "Intimidating Bellow",
+  "talent": "Battle Bellow",
+  "talentIds": [
+   "battle-bellow"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Simple",
+  "strain": "1",
+  "skillUse": "Yes",
+  "description": "The adept issues a terrifying bellow against all enemies within Battle Bellow rank ×10 yards, making an Intimidating Bellow test against the highest Social Defense among the target group. If successful, all affected enemies suffer a -1 penalty to their tests per success until the end of the next round. This knack does not affect targets who are immune to fear.",
+  "source": "C83"
+ },
+ {
+  "id": "knack-defiant-shout-battle-shout",
+  "name": "Defiant Shout",
+  "talent": "Battle Shout",
+  "talentIds": [
+   "battle-shout"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+WIL",
+  "attribute": "WIL",
+  "action": "Simple",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept issues a defiant shout from force of will alone against a target within Battle Shout rank ×5 yards by making a Defiant Shout test against the target's Social Defense. If successful, the target cannot use any fear-based abilities (such as Battle Shout, Frighten, or Terror) for one round per success. This knack is considered to be a use of Battle Shout for increasing Difficulty Number.",
+  "source": "C84"
+ },
+ {
+  "id": "knack-destructive-shout-battle-shout",
+  "name": "Destructive Shout",
+  "talent": "Battle Shout",
+  "talentIds": [
+   "battle-shout"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+WIL",
+  "attribute": "WIL",
+  "action": "Simple",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept channels their anger into a shout, making a Destructive Shout (6) test. Each success gives a +3 bonus to the next Damage test against an inanimate object in the same round.",
+  "source": "C84"
+ },
+ {
+  "id": "knack-photographic-memory-book-memory",
+  "name": "Photographic Memory",
+  "talent": "Book Memory",
+  "talentIds": [
+   "book-memory"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "None",
+  "step": "Rank+WIL",
+  "attribute": "WIL",
+  "action": "Standard",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept remembers the exact details of a place, up to Book Memory rank in yards in every direction. They make a Photographic Memory test against the highest Mystic Defense of any item or character (or the place itself) in the area. If successful, the adept successfully memorizes the details of the place. The place counts as one book for the purpose of the Book Memory talent, but cannot be transcribed as a piece of text could be. Like looking up a memorized book, the adept can envision the place in their mind's eye, allowing them to use Evidence Analysis to ask questions about the scene, or just examine details at their leisure. Note: Use of Evidence Analysis knacks is at the GM's discretion.",
+  "source": "C84"
+ },
+ {
+  "id": "knack-remember-conversation-book-memory",
+  "name": "Remember Conversation",
+  "talent": "Book Memory",
+  "talentIds": [
+   "book-memory"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "None",
+  "step": "Rank+WIL",
+  "attribute": "WIL",
+  "action": "Standard",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept remembers a conversation for later recall by making a Remember Conversation test against the highest Mystic Defense among all the speakers conversing. If successful, the adept successfully memorizes the conversation. A memorized conversation counts as one book for the purpose of the Book Memory talent.",
+  "source": "C84"
+ },
+ {
+  "id": "knack-one-eye-open-borrow-sense",
+  "name": "One Eye Open",
+  "talent": "Borrow Sense",
+  "talentIds": [
+   "borrow-sense"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Sustained (10 min)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "Before going to sleep, the adept meditates for 10 minutes and spends a Recovery test. For the next 10 hours, the adept adds their Borrow Sense rank to any Awareness tests made while sleeping to detect disturbances around them.",
+  "source": "C85"
+ },
+ {
+  "id": "knack-other-sense-borrow-sense",
+  "name": "Other Sense",
+  "talent": "Borrow Sense",
+  "talentIds": [
+   "borrow-sense"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "Rank+WIL",
+  "attribute": "WIL",
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept may target senses designated as [Other].",
+  "source": "C85"
+ },
+ {
+  "id": "knack-beast-summons-call-animal-companion",
+  "name": "Beast Summons",
+  "talent": "Call Animal Companion",
+  "talentIds": [
+   "call-animal-companion"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Free",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept has developed a connection or knowledge of creatures and can summon them. The adept thinks of a creature they are familiar with enough to recognize on sight. This can be broad, such as \"bird\", or specific, \"storm crow\", at the adept's discretion. The adept makes a Beast Summons test and compares it to the Social Defense of the nearest applicable creature within Call Animal Companion rank ×100 yards. If successful, the creature moves toward the adept at its fastest reasonable speed. If it fails, the result is compared to the Social Defense of the next closest applicable creature until a creature is summoned or all options have been exhausted. This knack does not improve the attitude of the summoned creature, nor does it prevent allies of the summoned creature from following. If the adept wants to summon additional creatures, reduce the test result by 1 for each additional creature, up to Call Animal Companion rank total creatures.",
+  "source": "C85"
+ },
+ {
+  "id": "knack-empathic-command-call-animal-companion",
+  "name": "Empathic Command",
+  "talent": "Call Animal Companion",
+  "talentIds": [
+   "call-animal-companion"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Free",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept commands and calms their trusted animal companion through emotion and mental imagery. They need not speak any commands, but must be within Empathic Command Rank yards of their animal companion. The adept may make an Empathic Command test in place of their animal companion's Willpower test to resist the effects of fear, charm, or other spells and talents directed against the animal companion which allow a test.",
+  "source": "C86"
+ },
+ {
+  "id": "knack-call-any-missile-call-missile",
+  "name": "Call Any Missile",
+  "talent": "Call Missile",
+  "talentIds": [
+   "call-missile"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Simple",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept is no longer restricted to ammunition or weapons they fired or threw and may call all thrown or fired objects within Call Missile Rank x 20 yards. The result determines the number of missiles called as usual. The adept may also direct this knack against a specific opponent, allowing them to steal any unsecured missiles or throwing weapons they have on their person. When used in this way, the adept makes a Call Missile test against the target's Mystic Defense. Each success calls a single throwing weapon or 3 missiles from their respective containers. Objects secured or \"locked away\" (secured by a rope or behind a closed door) cannot be retrieved as per normal.",
+  "source": "C86"
+ },
+ {
+  "id": "knack-overrun-special-maneuver-charge",
+  "name": "Overrun [Special Maneuver]",
+  "talent": "Charge",
+  "talentIds": [
+   "charge"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Overrun (Adept, Charge): The adept can spend an additional success on an Attack test to force the target to make a Knockdown test if the target has a lower Strength Step than the adept's mount. The Difficulty is the Attack test result.",
+  "source": "C86"
+ },
+ {
+  "id": "knack-claw-tool-claw-shape",
+  "name": "Claw Tool",
+  "talent": "Claw Shape",
+  "talentIds": [
+   "claw-shape"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Sustained",
+  "strain": "1 per minute",
+  "skillUse": "No",
+  "description": "The adept gains more control over their Claw Shape ability enabling them to use it outside of combat. They gain a +2 bonus to any test which might benefit from this ability such as crafting, intimidation, or climbing tests. Applicable tests are at the discretion of the GM. The adept can revert their hands back to normal at any time.",
+  "source": "C86"
+ },
+ {
+  "id": "knack-savage-limbs-claw-shape",
+  "name": "Savage Limbs",
+  "talent": "Claw Shape",
+  "talentIds": [
+   "claw-shape"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+STR",
+  "attribute": "STR",
+  "action": "Free",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept can apply the benefits of Claw Shape to any appendage, not just their hands. Each appendage has an appearance distinctive to the character, for example one adept may grow an elk's antlers from their head, another a ram's horns, or spikes from the tail in the case of a t'skrang. The appendage may not have any coverings which would obstruct this knack.",
+  "source": "C87"
+ },
+ {
+  "id": "knack-wrecking-claws-claw-shape",
+  "name": "Wrecking Claws",
+  "talent": "Claw Shape",
+  "talentIds": [
+   "claw-shape"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Sustained",
+  "strain": "1 per attack",
+  "skillUse": "No",
+  "description": "The adept can harden and lengthen their claws to improve their ability to damage barriers and structures. If used to destroy an object, the adept gains +5 to their Claw Shape Damage test. The adept can revert their hands back to normal at any time.",
+  "source": "C87"
+ },
+ {
+  "id": "knack-spider-climb-climbing",
+  "name": "Spider Climb",
+  "talent": "Climbing",
+  "talentIds": [
+   "climbing"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Standard",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept can climb sheer, vertical surfaces they may not normally be able to climb, including surfaces that may not be able to support their mass. Impossible to climb surfaces increase the Difficulty Number by +3 to +5. When using this knack, the adept may not engage in any other physical activity.",
+  "source": "C88"
+ },
+ {
+  "id": "knack-swinging-move-climbing",
+  "name": "Swinging Move",
+  "talent": "Climbing",
+  "talentIds": [
+   "climbing"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Standard",
+  "strain": "0+ (see text)",
+  "skillUse": "Yes (Novice)",
+  "description": "The adept makes Swinging Move test to travel distances by swinging from ropes or vines, such as an airship's rigging or a chandelier. When covering a distance up to their Movement Rate, the adept makes a Swinging Move (8) test; when swinging up to double their Movement Rate, they make a Swinging Move (12) test and take 1 Strain. The attempt counts as their move for the round. A successful Swinging Move test means the adept swings and lands where they want, while failure means the adept botches their landing and are knocked down, taking falling damage for falls over 10 feet (reduce the distance fallen by 10 ft).",
+  "source": "C88"
+ },
+ {
+  "id": "knack-halt-disease-cold-purify",
+  "name": "Halt Disease",
+  "talent": "Cold Purify",
+  "talentIds": [
+   "cold-purify"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+WIL",
+  "attribute": "WIL",
+  "action": "Sustained (1 min)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept spends a minute to prepare a poultice as normal. However, instead the poultice stops the progress of disease by making a Cold Purify test against the disease's Step. With two successes, the effect of the disease is halted. The victim does not heal any damage already inflicted; the knack merely prevents the disease ravaging them further.",
+  "source": "C88"
+ },
+ {
+  "id": "knack-getting-to-know-you-special-maneuver-conversation",
+  "name": "Getting to Know You [Special Maneuver]",
+  "talent": "Conversation",
+  "talentIds": [
+   "conversation"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Getting to Know You (Adept, Conversation): The adept can spend additional successes on a Conversation test for 1 Strain per success to learn more about the target. Each success spent in this way allows the adept to learn one of the targets fears, personality traits, or wants.",
+  "source": "C88"
+ },
+ {
+  "id": "knack-detect-poison-danger-sense",
+  "name": "Detect Poison",
+  "talent": "Danger Sense",
+  "talentIds": [
+   "danger-sense"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Simple",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept senses the presence of poison in food, drink, and even the air, within Danger Sense rank yards by making a Detect Poison test against the higher of the poison's Step or the Mystic Defense of the creature or character (in the case of a poison stinger or poisoned weapon). If successful, they detect poison on the target substance, object, or character. If a poison is carried in a tightly sealed container, like a vial or flask, or if the poison comprises a natural part of an animal, such as a spider's or scorpion's venom, the adept requires an additional success on their Detect Poison test to detect the poison's presence.",
+  "source": "C89"
+ },
+ {
+  "id": "knack-detect-weapon-danger-sense",
+  "name": "Detect Weapon",
+  "talent": "Danger Sense",
+  "talentIds": [
+   "danger-sense"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Simple",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept detects hidden weapons by making a Detect Weapon test and comparing the result against the Detection Difficulty of any concealed weapons within short range of visibility (see the Gamemaster's Guide, p. 135). If successful, they spot the weapon and learn its type, but are unaware of any magical properties it may possess. Once the adept notices a concealed weapon, they become aware of its presence and are alert to possible treachery. As a result, they cannot be surprised by an attack made with that weapon (see Conceal Object, Player's Guide p. 135) unless the weapon's owner takes different measures to gain surprise against them.",
+  "source": "C89"
+ },
+ {
+  "id": "knack-assess-intentions-diplomacy",
+  "name": "Assess Intentions",
+  "talent": "Diplomacy",
+  "talentIds": [
+   "diplomacy"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Sustained (10 minutes)",
+  "strain": "1",
+  "skillUse": "Yes (Journeyman)",
+  "description": "The adept discerns the true intentions of a Namegiver who they have been conversing with for at least ten minutes. The gamemaster makes a secret Assess Intentions test against the target's Social Defense for the adept. If successful, the target's true feelings about the matter being discussed are revealed. \"The target doesn't know what to feel,\" or \"the target hasn't made any plans yet,\" are both valid answers, though if the target is leaning one way or another on the issue, which should be specified. If the test fails, the reading is inaccurate.",
+  "source": "C89"
+ },
+ {
+  "id": "knack-poisoned-influence-diplomacy",
+  "name": "Poisoned Influence",
+  "talent": "Diplomacy",
+  "talentIds": [
+   "diplomacy"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "Yes (Journeyman)",
+  "description": "The adept inflames disputes and influences the development of mutual antipathy by making a Poisoned Influence test against the negotiating target's Social Defense. If successful, the negotiator's Attitude towards their opponents worsens by one degree for a number of hours equal to the adept's Diplomacy rank.\n\nWhile this might not necessarily result in an immediate fight or cause the target to walk away, the use of Poisoned Influence usually helps to get parties divided and unwilling to compromise.",
+  "source": "C90"
+ },
+ {
+  "id": "knack-ill-take-that-special-maneuver-disarm",
+  "name": "I'll Take That [Special Maneuver]",
+  "talent": "Disarm",
+  "talentIds": [
+   "disarm"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "Swordmaster 5, any Discipline 7",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "I'll Take That (Adept, Disarm): The adept can spend two additional successes on a Disarm test to capture the disarmed weapon in a free hand. If the adept doesn't have a free hand, they can drop whatever they are holding in one hand to capture the weapon.",
+  "source": "C90"
+ },
+ {
+  "id": "knack-ideal-appearance-disguise-self",
+  "name": "Ideal Appearance",
+  "talent": "Disguise Self",
+  "talentIds": [
+   "disguise-self"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Simple",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept uses illusion magic to temporarily boost their charisma. Each time they interact with another character, the adept may make an Angelic Appearance test against the target's Mystic Defense. The adept gains +1 for each success on their next Interaction test with the target.",
+  "source": "C90"
+ },
+ {
+  "id": "knack-tame-animal-dominate-beast",
+  "name": "Tame Animal",
+  "talent": "Dominate Beast",
+  "talentIds": [
+   "dominate-beast"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "Beastmaster 7, Cavalryman 8",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Standard",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept tames a creature by touching it and making a Tame Animal test against its Social Defense. If successful, the creature's Attitude toward the adept improves by one degree per success, to a maximum of Friendly. Once a creature's attitude has been raised to Friendly, the adept may ride it. No one else may ride the creature until it is trained; it is automatically Unfriendly to anyone who tries to ride it other than the adept, including any characters to whom the creature may have had a better attitude before. This knack may be used on a creature only once each day.",
+  "source": "C91"
+ },
+ {
+  "id": "knack-accompaniment-emotion-song",
+  "name": "Accompaniment",
+  "talent": "Emotion Song",
+  "talentIds": [
+   "emotion-song"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Sustained (10 min)",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept summons music to accompany their performance, granting an additional success to a successful test.",
+  "source": "C91"
+ },
+ {
+  "id": "knack-telling-the-tale-emotion-song",
+  "name": "Telling the Tale",
+  "talent": "Emotion Song",
+  "talentIds": [
+   "emotion-song"
+  ],
+  "requirements": "Rank 1",
+  "minRank": 1,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "The character must specify the artistic activity when this skill is",
+  "description": "The adept expands their repertoire for use with the Emotion Song talent. Instead of singing, they can perform any artistic activity, such as storytelling, reciting of poetry, or even performing a puppet show. Using this knack does not count as using a knack for any limitations.\n\nlearned. This skill may be learned more than once.",
+  "source": "C91"
+ },
+ {
+  "id": "knack-bribery-engaging-banter",
+  "name": "Bribery",
+  "talent": "Engaging Banter",
+  "talentIds": [
+   "engaging-banter"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "CHA+Rank",
+  "attribute": null,
+  "action": "Standard",
+  "strain": "0",
+  "skillUse": "Yes (Novice)",
+  "description": "Though most societies publicly disapprove of bribes, those same societies harbor many members more than willing to take them. Bribery is discreetly buying favors. Adepts with this knack can use any number of successful methods to disguise the exchange. The adept makes a Bribery test against the target's Social Defense, +1 for each additional target. If successful, the target does the favor asked. Small favors require a small amount of money, for example, 5 silver or the equivalent of a few hours' wages for each target. For large favors, the adept must produce a day's earnings for the targets. Larger-than-necessary bribes may receive a bonus to the Bribery test at the gamemaster's discretion.",
+  "source": "C92"
+ },
+ {
+  "id": "knack-augment-allys-form-enhance-animal-companion",
+  "name": "Augment Ally's Form",
+  "talent": "Enhance Animal Companion",
+  "talentIds": [
+   "enhance-animal-companion"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Beastmaster 5, Cavalryman 5",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Sustained",
+  "strain": "N/A",
+  "skillUse": "No",
+  "description": "This knack may be purchased multiple times. Each time it is purchased, the adept must select a different animal companion. The adept performs a week long ritual, eight hours a day, with their animal companion, changing their form. This ritual applies a Mask to the animal companion, or changes the Mask already applied; the animal companion cannot have more than one Mask. The animal companion must still be a viable animal companion after the Mask is applied and the Mask cannot increase the effective Circle of the base creature.",
+  "source": "C92"
+ },
+ {
+  "id": "knack-mold-allys-form-enhance-animal-companion",
+  "name": "Mold Ally's Form",
+  "talent": "Enhance Animal Companion",
+  "talentIds": [
+   "enhance-animal-companion"
+  ],
+  "requirements": "Rank 9 and Augment Ally’s Form",
+  "minRank": 9,
+  "restrictions": "Beastmaster 9, Cavalryman 9",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Sustained",
+  "strain": "N/A",
+  "skillUse": "No",
+  "description": "This knack may be purchased multiple times. Each time it is purchased, the adept must select a different animal companion. The adept performs a week long ritual, eight hours a day, with their animal companion, further changing their form. This ritual enhances a Mask already applied to the animal companion. If the animal companion does not have a Mask, this knack has no function. The Mask is changed to the effective Circle +1 version.",
+  "source": "C93"
+ },
+ {
+  "id": "knack-sculpt-allys-form-enhance-animal-companion",
+  "name": "Sculpt Ally's Form",
+  "talent": "Enhance Animal Companion",
+  "talentIds": [
+   "enhance-animal-companion"
+  ],
+  "requirements": "Rank 13 and Mold Ally’s Form",
+  "minRank": 13,
+  "restrictions": "Beastmaster 13, Cavalryman 13",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Sustained",
+  "strain": "N/A",
+  "skillUse": "No",
+  "description": "This knack may be purchased multiple times. Each time it is purchased, the adept must select a different animal companion. The adept performs a week long ritual, eight hours a day, with their animal companion, further changing their form. This ritual enhances a Mask already applied to the animal companion. If the animal companion does not have a Mask, this knack has no function. The Mask is changed to the effective Circle +2 version.",
+  "source": "C93"
+ },
+ {
+  "id": "knack-astral-survey-evidence-analysis",
+  "name": "Astral Survey",
+  "talent": "Evidence Analysis",
+  "talentIds": [
+   "evidence-analysis"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Sustained (10 minutes)",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "Using equal parts observation, logic, and divination magic, the adept also examines astral evidence to determine the answers to questions relating to their investigation.",
+  "source": "C93"
+ },
+ {
+  "id": "knack-cold-case-evidence-analysis",
+  "name": "Cold Case",
+  "talent": "Evidence Analysis",
+  "talentIds": [
+   "evidence-analysis"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Sustained (10 minutes)",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The Difficulty Number is increased by +5, but when using this knack to evaluate evidence more than a week old, add +1 to the Difficulty Number for each week after the first. This knack may be combined with other Evidence Analysis Knacks.",
+  "source": "C93"
+ },
+ {
+  "id": "knack-grand-entrance-first-impression",
+  "name": "Grand Entrance",
+  "talent": "First Impression",
+  "talentIds": [
+   "first-impression"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Standard",
+  "strain": "3",
+  "skillUse": "No",
+  "description": "The adept must make a grand gesture when entering a room by dramatically opening doors, sweeping aside curtains, etc. Once inside, the adept may make a First Impression test against the highest Social Defense of the room's occupants. With two successes, the Attitude of all occupants the adept has not previously met improves toward the adept by one degree. With at least three successes, it improves by two degrees.",
+  "source": "C94"
+ },
+ {
+  "id": "knack-efficient-armor-forging-forge-armor",
+  "name": "Efficient Armor Forging",
+  "talent": "Forge Armor",
+  "talentIds": [
+   "forge-armor"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Weaponsmith 5",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept can improve a number of pieces of armor equal to their Forge Armor rank at a time. All affected armor must be initiated at the same time and a test is made for each armor.",
+  "source": "C94"
+ },
+ {
+  "id": "knack-rapid-armor-forging-special-maneuver-forge-armor",
+  "name": "Rapid Armor Forging [Special Maneuver]",
+  "talent": "Forge Armor",
+  "talentIds": [
+   "forge-armor"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "Weaponsmith 6",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Rapid Forge (Adept, Forge Armor): The adept can spend additional successes to reduce the number of days required to use Forge Armor by one per success to a minimum of one day. This may not be used with Efficient Armor Forging.",
+  "source": "C94"
+ },
+ {
+  "id": "knack-efficient-weapon-forging-forge-weapon",
+  "name": "Efficient Weapon Forging",
+  "talent": "Forge Weapon",
+  "talentIds": [
+   "forge-weapon"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Weaponsmith 5",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept can improve a number of weapons equal to their Forge Weapon rank at a time. All affected weapons must be initiated at the same time and a test is made for each weapon.",
+  "source": "C94"
+ },
+ {
+  "id": "knack-rapid-weapon-forging-special-maneuver-forge-weapon",
+  "name": "Rapid Weapon Forging [Special Maneuver]",
+  "talent": "Forge Weapon",
+  "talentIds": [
+   "forge-weapon"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "Weaponsmith 6",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Rapid Forge (Adept, Forge Weapon): The adept can spend additional successes to reduce the number of days required to use Forge Weapon by one per success to a minimum of one day. This may not be used with Efficient Weapon Forging.",
+  "source": "C95"
+ },
+ {
+  "id": "knack-pounce-special-maneuver-great-leap",
+  "name": "Pounce [Special Maneuver]",
+  "talent": "Great Leap",
+  "talentIds": [
+   "great-leap"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Pounce (Adept, Close Combat): If the adept reaches their target with Great Leap and the target isn't too much larger, they may spend an additional success from the Attack test to force the target to make a Knockdown test against a Difficulty equal to the Attack test result.",
+  "source": "C95"
+ },
+ {
+  "id": "knack-vault-opponent-great-leap",
+  "name": "Vault Opponent",
+  "talent": "Great Leap",
+  "talentIds": [
+   "great-leap"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Simple",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "To use this knack, there must be space for the adept on the opposite side of their opponent. If so, the adept makes a Vault Opponent test against the target's Social Defense. The test result must provide enough movement (vertical and horizontal) to move over the target. If the result provides enough movement, the adept leaps over the target and lands on the opposite side of them. Also, if the test is successful, the target is Blindsided for the first Action test made against the target after landing. If the result does not provide enough movement, the adept is knocked down. This may only be used once against a given target per day.",
+  "source": "C95"
+ },
+ {
+  "id": "knack-evaluate-haggle",
+  "name": "Evaluate",
+  "talent": "Haggle",
+  "talentIds": [
+   "haggle"
+  ],
+  "requirements": "Rank 1",
+  "minRank": 1,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard",
+  "strain": "0",
+  "skillUse": "Yes (Novice)",
+  "description": "The adept has a shrewd sense for the true market value of an object. The adept examines the object and makes a Haggle test against the item's Mystic Defense. On one success, they learn the item's approximate price. Additional successes may disclose more detailed information based on the local or global economy, at the gamemaster's discretion. On two successes, the adept also learns the item's hidden value, if any, not readily apparent to the casual observer (for example if it is worth more to collectors). When evaluating magical items, the adept learns if the item is magical on three successes, but not the effect or purpose of its enchantment.",
+  "source": "C95"
+ },
+ {
+  "id": "knack-psychometry-item-history",
+  "name": "Psychometry",
+  "talent": "Item History",
+  "talentIds": [
+   "item-history"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept briefly handles an item and gains impressions about its history. These impressions can take various forms, from images, voices, scenes played out from the item's perspective, etc. Most adepts have a particular style for the form of their impressions. The adept makes a Psychometry test against the item's Mystic Defense. Each success allows the adept to ask a question about the item, and what it has done and seen within the previous Item History rank days.",
+  "source": "C96"
+ },
+ {
+  "id": "knack-touching-the-past-item-history",
+  "name": "Touching the Past",
+  "talent": "Item History",
+  "talentIds": [
+   "item-history"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept can learn additional information from handling an item over an extended period, 1 hour each day for a week. This knack cannot be used at the same time as Item History during this time period as the adept's pattern begins to interfere with the item's pattern. The adept makes a Touching the Past test against the item's Mystic Defense. Each success allows the adept to ask a question about the item and its history. The answers are vague and never reveal Key Knowledge, but can provide some insight and direction about where to look for such information. This may come in the form of visions from the item's perspective, disembodied voices, ghostly scenes reliving the moment, etc.",
+  "source": "C96"
+ },
+ {
+  "id": "knack-shackle-shrug-lock-picking",
+  "name": "Shackle Shrug",
+  "talent": "Lock Picking",
+  "talentIds": [
+   "lock-picking"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Sustained (1 minute)",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept escapes from bonds around their hands or feet by gradually straining against them, and using extraordinary flexibility and magic to extricate their wrists or ankles from openings too small to wriggle out of normally. The adept spends one minute attempting to get out of the bonds, then makes a Shackle Shrug test against a Difficulty Number based on the type of bindings.\n\nTwine or string carries a Difficulty Number of 5; rope tied by an inexperienced captor has a Difficulty Number of 7; rope tied by an experienced jailer has a Difficulty Number of 9; steel shackles have a Difficulty Number of 11; magical shackles have a Difficulty Number equal to the shackles' Mystic Defense. Because it is always easier to escape from shackles that bind the wrists than those around the ankles, add +2 to the Difficulty Number if the shackles bind the feet. If successful, the adept escapes.\n\nIf they fail, the adept may try again, but requires an additional success cumulatively. The adept may make up to Shackle Shrug rank attempts per set of bindings each day.",
+  "source": "C96"
+ },
+ {
+  "id": "knack-extend-range-long-shot",
+  "name": "Extend Range",
+  "talent": "Long Shot",
+  "talentIds": [
+   "long-shot"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Simple",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "Instead of extending their weapon's maximum distance beyond Long Range, the adept extends the effective Short Range distance of their weapon to the maximum Long Range, suffering no distance penalty to their Attack test.",
+  "source": "C97"
+ },
+ {
+  "id": "knack-aggressive-maneuver-maneuver",
+  "name": "Aggressive Maneuver",
+  "talent": "Maneuver",
+  "talentIds": [
+   "maneuver"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Simple",
+  "strain": "2",
+  "skillUse": "Yes (Journeyman)",
+  "description": "The adept uses aggressive positioning to gain a superior offensive position, while not improving their defensive position. They make an Aggressive Maneuver test against the target's Physical Defense. Each success gives the adept a +2 bonus to close combat Attack tests against the target until the end of the round. If the adept is using the Aggressive Attack combat option, they gain a +2 bonus to the Aggressive Maneuver test.",
+  "source": "C97"
+ },
+ {
+  "id": "knack-feint-maneuver",
+  "name": "Feint",
+  "talent": "Maneuver",
+  "talentIds": [
+   "maneuver"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Simple",
+  "strain": "2",
+  "skillUse": "Yes (Journeyman)",
+  "description": "The adept makes a Feint test against the target's Social Defense. If successful, the adept deceives the target and they are Harried for the adept's next Attack test against them. Each subsequent use of this talent against a target requires an additional success. If the adept is using the Defensive Stance combat option, they gain a +2 bonus to the Feint test and the target is Harried until the end of the round.",
+  "source": "C98"
+ },
+ {
+  "id": "knack-hamstring-special-maneuver-maneuver",
+  "name": "Hamstring [Special Maneuver]",
+  "talent": "Maneuver",
+  "talentIds": [
+   "maneuver"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Hamstring (Adept, Close Combat): The adept may spend an additional success on an Attack test to halve the opponent's Movement Rate until the end of the next round. If the attack causes a Wound, the penalty lasts until the Wound is healed. The adept must be using a sharp weapon or claws to use this special maneuver.",
+  "source": "C98"
+ },
+ {
+  "id": "knack-patient-maneuver-maneuver",
+  "name": "Patient Maneuver",
+  "talent": "Maneuver",
+  "talentIds": [
+   "maneuver"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Free - see text",
+  "strain": "1",
+  "skillUse": "Yes (Journeyman)",
+  "description": "The adept fights defensively for a turn, creating an opening. This knack is announced prior to determining Initiative and uses the adept's Standard Action for the round. After announcing the knack, the adept makes a Patient Maneuver test and replaces their Physical Defense with the result until the end of the round. If the adept is not successfully attacked during this round, the first close combat attack the adept makes in the following round gains a bonus to the Attack test and Damage test equal to the adept's Maneuver rank.",
+  "source": "C98"
+ },
+ {
+  "id": "knack-setup-maneuver",
+  "name": "Setup",
+  "talent": "Maneuver",
+  "talentIds": [
+   "maneuver"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Simple",
+  "strain": "2",
+  "skillUse": "Yes (Journeyman)",
+  "description": "The adept maneuvers into a position to aid an ally against an opponent. They make a Setup test against the target's Social Defense. Each success gives the ally +2 to their next close combat Attack test against the target and +2 to their Physical Defense against the target until the end of the round. If the adept is using the Defensive Stance combat option, or the ally also knows this knack, they gain +2 to the Setup test.",
+  "source": "C98"
+ },
+ {
+  "id": "knack-deflect-blow-melee-weapons",
+  "name": "Deflect Blow",
+  "talent": "Melee Weapons",
+  "talentIds": [
+   "melee-weapons"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Simple",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept achieves greater skill at defensive fighting. When using the Defensive Stance combat option, they can freely determine the bonus to Physical Defense, up to a bonus equal to their Melee Weapons Rank. The penalty to Action tests is equal to the bonus to Physical Defense. For example, a character with a Melee Weapons Rank of 9 can receive a bonus ranging from +1 to +9, and receives a penalty from –1 to –9 as appropriate. Deflect Blow requires one use of the Melee Weapons talent in the round this knack is used, otherwise the adept suffers the penalty in the following round from overextending themselves, without receiving the Defense bonus. The effects of this knack end immediately if the adept is disarmed.",
+  "source": "C99"
+ },
+ {
+  "id": "knack-improvised-weapon-melee-weapons",
+  "name": "Improvised Weapon",
+  "talent": "Melee Weapons",
+  "talentIds": [
+   "melee-weapons"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Standard",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept suffers no penalties when using improvised weapons.",
+  "source": "C99"
+ },
+ {
+  "id": "knack-improved-improvised-weapon-melee-weapons",
+  "name": "Improved Improvised Weapon",
+  "talent": "Melee Weapons",
+  "talentIds": [
+   "melee-weapons"
+  ],
+  "requirements": "Rank 7 and Improvised Weapon",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept suffers no penalties when using improvised weapons and can use other Melee Weapons knacks with this knack.",
+  "source": "C99"
+ },
+ {
+  "id": "knack-mind-blade-melee-weapons",
+  "name": "Mind Blade",
+  "talent": "Melee Weapons",
+  "talentIds": [
+   "melee-weapons"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept creates a melee weapon from sheer will at a moment's notice. The weapon appears as a distortion of the air, shaped like a melee weapon of the adept's choice, with a Damage Step equal to their Mind Blade Rank. The adept uses the blade in melee combat as normal. No Strength minimum applies for using a mind blade. The weapon lasts for Mind Blade Rank minutes, but may be dispelled by the adept before that time elapses. Mind blades may be broken using magical abilities and the wielder may be disarmed as with a normal melee weapon. A mind blade that is broken or leaves the adept's hand is automatically dispelled.",
+  "source": "C99"
+ },
+ {
+  "id": "knack-swing-attack-melee-weapons",
+  "name": "Swing Attack",
+  "talent": "Melee Weapons",
+  "talentIds": [
+   "melee-weapons"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "Yes (Novice)",
+  "description": "The adept swings down at an opponent from an elevated position using sturdy ropes, ship rigging, or vines. Before the attack, the adept decides whether to swing past, or land next to the target. If the adept swings past, the attack is treated as a Swooping Attack with no penalties or Strain cost for Splitting Movement. The adept makes a Swing Attack test as a close combat Attack test against the target's Physical Defense. If successful, each extra success inflicts an additional point of damage (generally +3 for each success).",
+  "source": "C100"
+ },
+ {
+  "id": "knack-tail-weapon-melee-weapons",
+  "name": "Tail Weapon",
+  "talent": "Melee Weapons",
+  "talentIds": [
+   "melee-weapons"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "Tail Combat",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Simple",
+  "strain": "0",
+  "skillUse": "",
+  "description": "When the adept can use their Tail Attack combat option, this knack can be used with Melee Weapons in the same round. This attack cannot benefit from any other knacks.",
+  "source": "C100"
+ },
+ {
+  "id": "knack-give-ground-special-maneuver-melee-weapons-unarmed-combat",
+  "name": "Give Ground [Special Maneuver]",
+  "talent": "Melee Weapons, Unarmed Combat",
+  "talentIds": [
+   "melee-weapons",
+   "unarmed-combat"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Give Ground (Adept, Close Combat): The adept may spend additional successes to retreat two yards per success. The adept gains +1 to Physical Defense until the end of the next round for every two yards ceded through this special maneuver. Movement through this special maneuver does not trigger effects from opponents, but opponents are allowed to follow the adept up to their remaining Movement Rate as a Free action. The adept is limited to Rank yards.",
+  "source": "C100"
+ },
+ {
+  "id": "knack-harrying-attack-special-maneuver-melee-weapons",
+  "name": "Harrying Attack [Special Maneuver]",
+  "talent": "Melee Weapons",
+  "talentIds": [
+   "melee-weapons"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Harrying Attack (Adept, Close Combat): The adept may spend two additional successes on a close combat Attack test to give the target a choice: until the end of the next round, reduce their Movement Rate to 0 or be Harried.",
+  "source": "C100"
+ },
+ {
+  "id": "knack-overpower-special-maneuver-melee-weapons",
+  "name": "Overpower [Special Maneuver]",
+  "talent": "Melee Weapons",
+  "talentIds": [
+   "melee-weapons"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "Strength 14",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Overpower (Adept, Close Combat): The adept may spend two additional successes on a close combat Attack test to force the target to make a Knockdown test against a Difficulty Number equal to the Attack test result. If the test fails, the target is knocked down and knocked back a number of yards equal to the total number of successes on the Attack test. The adept must be wielding a weapon in two hands to use this special maneuver.",
+  "source": "C101"
+ },
+ {
+  "id": "knack-flare-missile-weapons-throwing-weapons",
+  "name": "Flare",
+  "talent": "Missile Weapons, Throwing Weapons",
+  "talentIds": [
+   "missile-weapons",
+   "throwing-weapons"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Standard",
+  "strain": "2",
+  "skillUse": "",
+  "description": "The adept causes their missile or thrown weapon to shine brightly in their target's eyes. If the Attack test is successful, the target suffers from Partial Blindness until the end of their next turn.",
+  "source": "C101"
+ },
+ {
+  "id": "knack-point-blank-shot-missile-weapons-throwing-weapons",
+  "name": "Point-Blank Shot",
+  "talent": "Missile Weapons, Throwing Weapons",
+  "talentIds": [
+   "missile-weapons",
+   "throwing-weapons"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "",
+  "description": "The adept reduces the minimum range of their missile or thrown weapon to 0 yards and may attack adjacent opponents with it.",
+  "source": "C101"
+ },
+ {
+  "id": "knack-wind-bow-missile-weapons",
+  "name": "Wind Bow",
+  "talent": "Missile Weapons",
+  "talentIds": [
+   "missile-weapons"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept manipulates the wind, shaping the whirling, shimmering elemental forces into a bow, crossbow, or other missile weapon which can propel a projectile with terrific force. The weapon is used like a normal weapon of its kind, but has a Damage Step equal to the adept's Wind Bow Rank. Attack tests are made as normal. The weapon lasts for Wind Bow Rank minutes, but the adept may dispel it at any time. The weapon may be broken or taken from the adept like any other weapon of its type, in which case it is automatically dispelled.",
+  "source": "C101"
+ },
+ {
+  "id": "knack-precise-shot-mystic-aim",
+  "name": "Precise Shot",
+  "talent": "Mystic Aim",
+  "talentIds": [
+   "mystic-aim"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Simple",
+  "strain": "3",
+  "skillUse": "",
+  "description": "If Mystic Aim was successful, the adept may declare Called Shots against the target without Strain cost or penalty.",
+  "source": "C102"
+ },
+ {
+  "id": "knack-mapmaking-navigation",
+  "name": "Mapmaking",
+  "talent": "Navigation",
+  "talentIds": [
+   "navigation"
+  ],
+  "requirements": "Rank 2",
+  "minRank": 2,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "NA",
+  "description": "As the skill, Player's Guide, p. 197.",
+  "source": "C102"
+ },
+ {
+  "id": "knack-read-river-navigation",
+  "name": "Read River",
+  "talent": "Navigation",
+  "talentIds": [
+   "navigation"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "Yes (Novice)",
+  "description": "The adept guides a riverboat through the often treacherous waters of a river. This can also be used to track another riverboat along the river. To track another riverboat, the adept makes a Read River test against the target riverboat captain's Pilot Boat Step, modified at the gamemaster's discretion.",
+  "source": "C102"
+ },
+ {
+  "id": "knack-improvised-pattern-patterncraft",
+  "name": "Improvised Pattern",
+  "talent": "Patterncraft",
+  "talentIds": [
+   "patterncraft"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "NA",
+  "attribute": null,
+  "action": "Simple",
+  "strain": "1+ (see below)",
+  "skillUse": "No",
+  "description": "The adept has learned to adapt their spell patterns on the fly. Prior to a Thread Weaving test for the purpose of weaving threads for a spell, you may add, remove, and/or adjust any extra threads. The spellcaster is still limited to their normal extra thread maximum. Each thread affected in this fashion costs 1 Strain. If this effectively completes the spell (now all intended threads are woven), the spellcaster may make a Spellcasting test as normal. The assumed order of threads woven is first required threads, followed by extra threads in an order of the caster's choice. For example, a spellcaster's first Thread Weaving attempt did not go as planned and the battlefield has changed. Now, they can choose to remove the extra threads they had intended on weaving, add additional extra threads, and/or change the purpose of unwoven extra threads (e.g. instead of additional range, choose increased area).",
+  "source": "C102"
+ },
+ {
+  "id": "knack-streetwise-picking-pockets",
+  "name": "Streetwise",
+  "talent": "Picking Pockets",
+  "talentIds": [
+   "picking-pockets"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "NA",
+  "description": "As the skill, Player's Guide, p. 201.",
+  "source": "C103"
+ },
+ {
+  "id": "knack-make-concession-resist-taunt",
+  "name": "Make Concession",
+  "talent": "Resist Taunt",
+  "talentIds": [
+   "resist-taunt"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Free",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept accepts their opponent has valid points to make, such as the quality of the sword is indeed superb or the Sky Raider is quite terrifying, while using that to mitigate damage. Instead of making a Resist Taunt test, the adept reduces the number of successes on a successful Action test against which Resist Taunt can be applied by one. This cannot reduce a result below two successes.",
+  "source": "C103"
+ },
+ {
+  "id": "knack-claw-riposte-riposte",
+  "name": "Claw Riposte",
+  "talent": "Riposte",
+  "talentIds": [
+   "riposte"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Free",
+  "strain": "3",
+  "skillUse": "",
+  "description": "The adept can use Riposte against unarmed attacks, including creature attacks.",
+  "source": "C103"
+ },
+ {
+  "id": "knack-shield-drive-shield-bash",
+  "name": "Shield Drive",
+  "talent": "Shield Bash",
+  "talentIds": [
+   "shield-bash"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+STR",
+  "attribute": "STR",
+  "action": "Simple",
+  "strain": "2",
+  "skillUse": "Yes (Journeyman)",
+  "description": "The adept quickly bashes the target with their shield and makes a Shield Drive test against the target's Physical Defense. If successful, the target makes a Knockdown test against the Shield Drive result. The adept loses any Defense bonuses from their shield until their action in the following round.",
+  "source": "C103"
+ },
+ {
+  "id": "knack-forgery-slough-blame",
+  "name": "Forgery",
+  "talent": "Slough Blame",
+  "talentIds": [
+   "slough-blame"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "NA",
+  "description": "As the skill, Player's Guide, p. 197.",
+  "source": "C104"
+ },
+ {
+  "id": "knack-arcane-accuracy-spellcasting",
+  "name": "Arcane Accuracy",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 2",
+  "minRank": 2,
+  "restrictions": "Wizard 2",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The Wizard lends temporary arcane aid to an ally's attack. The Wizard touches a willing target and makes a Spellcasting (6) test. If successful, the target gains +2 to their next Attack test targeting Physical Defense until the end of the next round. Using this knack is a Simple action if the adept used Wizardry to attempt weaving threads this round.",
+  "source": "C104"
+ },
+ {
+  "id": "knack-arcane-edge-spellcasting",
+  "name": "Arcane Edge",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "Wizard 3",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The Wizard briefly empowers an ally's attacks with arcane energy. The Wizard touches a willing target and makes a Spellcasting (6) test. If successful, the target gains +2 to their next Damage test using a weapon or claws until the end of the next round. Using this knack is a Simple action if the adept has used Wizardry to weave threads this round. Using this knack is a Simple action if the adept used Wizardry to attempt weaving threads this round.",
+  "source": "C105"
+ },
+ {
+  "id": "knack-acid-splash-spellcasting",
+  "name": "Acid Splash",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 2",
+  "minRank": 2,
+  "restrictions": "Elementalist 2",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "Water - Acid. The Elementalist makes a flicking motion at a target within 10 yards, causing acid to manifest and weaken their armor briefly. The Elementalist makes a Spellcasting test against the target's Mystic Defense. If successful, the target has -2 Physical Armor until the end of the next round. Using this knack is a Simple action if the adept has used Elementalism to attempt weaving threads this round.",
+  "source": "C105"
+ },
+ {
+  "id": "knack-astral-strain-spellcasting",
+  "name": "Astral Strain",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 2",
+  "minRank": 2,
+  "restrictions": "Nethermancer 2",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The Nethermancer uses a minor hex on a target within 10 yards, weakening their pattern. The Nethermancer makes a Spellcasting test against the target's Mystic Defense. If successful, the target suffers -2 Mystic Defense until the end of the next round. Using this knack is a Simple action if the adept used Nethermancy to attempt weaving threads this round.",
+  "source": "C105"
+ },
+ {
+  "id": "knack-astral-ward-spellcasting",
+  "name": "Astral Ward",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 2",
+  "minRank": 2,
+  "restrictions": "Wizard 2",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The Wizard creates a brief ward on the pattern of an ally within 10 yards. The Wizard makes a Spellcasting (6) test against a willing target. If successful, the target gains +2 Mystic Defense until the end of the next round. Using this knack is a Simple action if the adept used Wizardry to attempt weaving threads this round.",
+  "source": "C105"
+ },
+ {
+  "id": "knack-befuddle-spellcasting",
+  "name": "Befuddle",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 2",
+  "minRank": 2,
+  "restrictions": "Illusionist 2",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The Illusionist taps their temple while staring at a target within 10 yards, causing momentary confusion. The Illusionist makes a Spellcasting test against the target's Mystic Defense. If successful, the target suffers -2 Social Defense until the end of the next round. Using this knack is a Simple action if the adept used Illusionism to attempt weaving threads this round.",
+  "source": "C106"
+ },
+ {
+  "id": "knack-bleed-spellcasting",
+  "name": "Bleed",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "Nethermancer 3",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The Nethermancer scrapes a nail against their wrist while staring at a target within 10 yards, briefly weakening their body. The Nethermancer makes a Spellcasting test against the target's Mystic Defense. If successful, the target suffers -2 Wound Threshold until the end of the next round. Using this knack is a Simple action if the adept used Nethermancy to attempt weaving threads this round.",
+  "source": "C106"
+ },
+ {
+  "id": "knack-burst-of-speed-spellcasting",
+  "name": "Burst of Speed",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "Elementalist 3",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "Air. The Elementalist briefly imbues an ally within 10 yards with air, granting them brief fleetness. The Elementalist makes a Spellcasting (6) test against a willing target. If successful, the target gains +4 Movement Rate until the end of the next round. Using this knack is a Simple action if the adept used Elementalism to attempt weaving threads this round.",
+  "source": "C106"
+ },
+ {
+  "id": "knack-courage-spellcasting",
+  "name": "Courage",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 2",
+  "minRank": 2,
+  "restrictions": "Illusionist 2",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The Illusionist gives an ally within 10 yards an encouraging smile. The Illusionist makes a Spellcasting (6) test against a willing target. If successful, the target gains +1 per success to their next Initiative test until the end of the next round if their declared action is a close combat Attack test. Using this knack is a Simple action if the adept used Illusionism to attempt weaving threads this round.",
+  "source": "C106"
+ },
+ {
+  "id": "knack-deflection-spellcasting",
+  "name": "Deflection",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "Wizard 4",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The Wizard enhances an ally's ability to evade attack. The Wizard touches a willing target and makes a Spellcasting (6) test. If successful, the target gains +2 Physical Defense until the end of the next round. Using this knack is a Simple action if the adept used Wizardry to attempt weaving threads this round.",
+  "source": "C107"
+ },
+ {
+  "id": "knack-doubt-spellcasting",
+  "name": "Doubt",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "Illusionist 4",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The Illusionist frowns at a target within 10 yards causing them to experience momentary doubt over their course of action. The Illusionist makes a Spellcasting test against the target's Mystic Defense. If successful, the target suffers -1 per success to their next Initiative test. Using this knack is a Simple action if the adept used Illusionism to attempt weaving threads this round.",
+  "source": "C107"
+ },
+ {
+  "id": "knack-fluster-spellcasting",
+  "name": "Fluster",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Illusionist 5",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The Illusionist makes an expression at a target within 10 yards, causing them to become briefly flustered. The Illusionist makes a Spellcasting test against the target's Mystic Defense. If successful, the target suffers -2 to their next Action test until the end of the next round. Using this knack is a Simple action if the adept used Illusionism to attempt weaving threads this round.",
+  "source": "C107"
+ },
+ {
+  "id": "knack-fortify-armor-spellcasting",
+  "name": "Fortify Armor",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 2",
+  "minRank": 2,
+  "restrictions": "Elementalist 2",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "Earth - Metal. The Elementalist infuses an ally or their armor with metal briefly, strengthening them against physical attack. The Elementalist touches a willing target and makes a Spellcasting (6) test. If successful, the target gains +2 Physical Armor until the end of the next round. Using this knack is a Simple action if the adept used Elementalism to attempt weaving threads this round.",
+  "source": "C107"
+ },
+ {
+  "id": "knack-fortify-pattern-spellcasting",
+  "name": "Fortify Pattern",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Wizard 5",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The Wizard uses arcane energy to fortify an ally's pattern against mystic damage. The Wizard touches a willing target and makes a Spellcasting (6) test. If successful, the target gains +2 Mystic Armor until the end of the next round. Using this knack is a Simple action if the adept used Wizardry to attempt weaving threads this round.",
+  "source": "C108"
+ },
+ {
+  "id": "knack-grasping-vines-spellcasting",
+  "name": "Grasping Vines",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Elementalist 5",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "Wood - The Elementalist summons and encourages vines to grow in a 4-yard radius within 10 yards, briefly hindering any within before dying back. The Elementalist makes a Spellcasting test against the highest Mystic Defense in the area. If successful, Movement Rates are halved within the area until the end of the next round. Using this knack is a Simple action if the adept used Elementalism to attempt weaving threads this round.",
+  "source": "C108"
+ },
+ {
+  "id": "knack-pattern-stress-spellcasting",
+  "name": "Pattern Stress",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "Nethermancer 4",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The Nethermancer hexes a target within 10 yards, weakening their pattern against mystic attacks. The Nethermancer makes a Spellcasting test against the target's Mystic Defense. If successful, the target suffers -2 Mystic Armor until the end of the next round. Using this knack is a Simple action if the adept used Nethermancy to attempt weaving threads this round.",
+  "source": "C108"
+ },
+ {
+  "id": "knack-soothe-venom-spellcasting",
+  "name": "Soothe Venom",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "Elementalist 4",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "Fire - The Elementalist warms and soothes a victim afflicted by poison, reducing its effects temporarily. The Elementalist touches the target and makes a Spellcasting (6) test against a willing target. If successful, the Step of any poisons affecting the target is reduced by -2 until the end of the next round. Using this knack is a Simple action if the adept used Elementalism to attempt weaving threads this round.",
+  "source": "C108"
+ },
+ {
+  "id": "knack-sprain-spellcasting",
+  "name": "Sprain",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Nethermancer 5",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The Nethermancer selects a target within 10 yards and pops their knuckles, causing the target to briefly falter in their movements. The Nethermancer makes a Spellcasting test against the target's Mystic Defense. If successful, the target's Movement Rate is halved until the end of the next round. Using this knack is a Simple action if the adept used Nethermancy to attempt weaving threads this round.",
+  "source": "C109"
+ },
+ {
+  "id": "knack-stutter-spellcasting",
+  "name": "Stutter",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 3",
+  "minRank": 3,
+  "restrictions": "Illusionist 3",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The Illusionist points out a target within 10 yards and inflicts upon them a minor curse of stuttering. The Illusionist makes a Spellcasting test against the target's Mystic Defense. If successful, the target suffers -2 to Charisma-based tests until the end of the next round. Using this knack is a Simple action if the adept used Illusionism to attempt weaving threads this round.",
+  "source": "C109"
+ },
+ {
+  "id": "knack-unsettle-spellcasting",
+  "name": "Unsettle",
+  "talent": "Spellcasting",
+  "talentIds": [
+   "spellcasting"
+  ],
+  "requirements": "Rank 2",
+  "minRank": 2,
+  "restrictions": "Nethermancer 2",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard (Special)",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The Nethermancer stares at a target within 10 yards, catching their eye while the target sees something unsettling within. The Nethermancer makes a Spellcasting test against the target's Mystic Defense. If successful, the target suffers -2 to Willpower-based tests until the end of the next round. This does not include Effect tests. Using this knack is a Simple action if the adept used Nethermancy to attempt weaving threads this round.",
+  "source": "C109"
+ },
+ {
+  "id": "knack-astral-stealth-stealthy-stride",
+  "name": "Astral Stealth",
+  "talent": "Stealthy Stride",
+  "talentIds": [
+   "stealthy-stride"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept has learned to further conceal their actions and their Stealthy Stride result also conceals them in astral space.",
+  "source": "C110"
+ },
+ {
+  "id": "knack-subtle-casting-stealthy-stride",
+  "name": "Subtle Casting",
+  "talent": "Stealthy Stride",
+  "talentIds": [
+   "stealthy-stride"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Free",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "Illusion. The adept knows how to use illusion magic to conceal their spellcasting activities. When the adept begins the process of casting a spell (either by weaving threads or spellcasting), they make a Subtle Casting test. The spell must not have any very obvious casting requirements in the description (GM discretion). This creates the difficulty for onlookers to notice the adept is casting a spell.",
+  "source": "C110"
+ },
+ {
+  "id": "knack-traceless-stride-stealthy-stride",
+  "name": "Traceless Stride",
+  "talent": "Stealthy Stride",
+  "talentIds": [
+   "stealthy-stride"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "Rank+DEX",
+  "attribute": "DEX",
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "The adept can conceal not only their presence, but that they were ever there in the first place by not leaving any footprints while using Stealthy Stride on any surface. Once used, the effect lasts for Stealthy Stride Rank rounds, but ends if the adept stops using the talent.",
+  "source": "C110"
+ },
+ {
+  "id": "knack-absorb-spell-steel-thought",
+  "name": "Absorb Spell",
+  "talent": "Steel Thought",
+  "talentIds": [
+   "steel-thought"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Free",
+  "strain": "1",
+  "skillUse": "",
+  "description": "Skill Use; No The adept has learned how to mitigate the effects of spellcasting attacks. Instead of making a Steel Thought test, the adept reduces the number of successes on a successful Spellcasting test against which Steel Thought can be applied by one. This cannot reduce an attack below two successes.",
+  "source": "C110"
+ },
+ {
+  "id": "knack-dirty-fighting-surprise-strike",
+  "name": "Dirty Fighting",
+  "talent": "Surprise Strike",
+  "talentIds": [
+   "surprise-strike"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Simple",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept uses whatever tactics they can to gain an advantage on their opponent. The adept makes a Dirty Fighting test against the target's Social Defense. Each success gives a +2 to the next close combat Attack test this round against the target. The adept may not use or have already used Surprise Strike this round.",
+  "source": "C111"
+ },
+ {
+  "id": "knack-opening-special-maneuver-tactics",
+  "name": "Opening [Special Maneuver]",
+  "talent": "Tactics",
+  "talentIds": [
+   "tactics"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Opening (Adept): For 1 Strain, the adept may spend additional successes on an Attack test to give all allies +1 to Attack tests against this target until the end of the round. If the target is afflicted by a status effect caused by you or one of your allies, the bonus lasts until the end of the next round.",
+  "source": "C111"
+ },
+ {
+  "id": "knack-detect-spirit-elementalism-nethermancy-scout-weaving",
+  "name": "Detect Spirit",
+  "talent": "Elementalism, Nethermancy, Scout Weaving",
+  "talentIds": [
+   "thread-weaving"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept uses divination magic and their natural connection to spirits to detect any in the area. To do so, the adept makes a Detect Spirit test against the Mystic Defense of all spirits within 30 yards. If successful, the adept can sense the presence of the spirit and use spells or talents to communicate and interact with the spirit. Unlike similar Half-Magic, this knack is not always on, but it can detect any type of spirit. This knack does not provide the adept with the type of spirit detected.",
+  "source": "C111"
+ },
+ {
+  "id": "knack-detect-true-element-elementalism-scout-weaving-thread-smithing",
+  "name": "Detect True Element",
+  "talent": "Elementalism, Scout Weaving, Thread Smithing",
+  "talentIds": [
+   "thread-weaving"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Standard",
+  "strain": "1",
+  "skillUse": "The non-magical version of this talent is five separate skills, one for each element, and the character must have an appropriate tool to detect the True element.",
+  "description": "The adept uses divination magic and their natural connection to the elements to detect any pockets of True elements in the area. To do so, the adept makes a Detect True Element test against the Detection difficulty of all elemental pockets within Rank x 100 yards. If successful, the adept knows the rough direction and intensity of any pockets or lodes. Intensity is a combination of the size and purity. See the Enchanting chapter for more details on this knack.\n\nElementalists have this ability as part of their Half-Magic and are not required to learn this knack.",
+  "source": "C111"
+ },
+ {
+  "id": "knack-harvest-true-element-elementalism",
+  "name": "Harvest True Element",
+  "talent": "Elementalism",
+  "talentIds": [
+   "thread-weaving"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+PER",
+  "attribute": "PER",
+  "action": "Sustained (4 hours)",
+  "strain": "0",
+  "skillUse": "The non-magical version of this talent is five separate skills, one",
+  "description": "The adept uses their knowledge and natural connection to the elements to harvest True elements from a suitable lode or pocket, or uses the appropriate tool to harvest from a lode. To do so, the adept spends four hours working the site and makes a Harvest True Element test against the Harvest Difficulty. Each success yields one kernel of the appropriate quality.\n\nAdepts can also use this knack to purify impure kernels into perfect quality kernels. See p. 129 for details.\n\nSee the Enchanting chapter for more details on this knack.\n\nfor each element, and the character must have an appropriate tool to harvest the True element.",
+  "source": "C113"
+ },
+ {
+  "id": "knack-ghost-master-ritual-thread-weaving",
+  "name": "Ghost Master Ritual",
+  "talent": "Thread Weaving",
+  "talentIds": [
+   "thread-weaving"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "No",
+  "description": "The adept summons the ghost of a practitioner of his Discipline as a trainer for Circle advancement. See Ghost Masters, p. 19, for more information. Unlike other Thread Weaving talent knacks available to all types of Thread Weaving, the Ghost Master Ritual talent knack is specific to the Thread Weaving talent of each Discipline, as the ritual to be performed differs, and if the knack is learned from a tutor, the tutor must follow that Discipline. For example, an adept who is a Warrior and Archer must learn this talent knack twice, once from a Warrior tutor and once from an Archer tutor, to be able to summon a ghost master for both Disciplines.",
+  "source": "C113"
+ },
+ {
+  "id": "knack-mind-armor-thread-weaving",
+  "name": "Mind Armor",
+  "talent": "Thread Weaving",
+  "talentIds": [
+   "thread-weaving"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Standard",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept fashions a suit of armor from sheer will at a moment's notice. The armor appears as shimmering air around the adept, and has a Physical Armor Rating equal to their Mind Armor Rank. Mind armor fits together in such a way as to allow the adept to move, similar to real armor. Mind Armor provides no Mystic Armor protection, but has no Initiative Penalty either. If other armor is worn, only the higher of any Armor Rating applies. Each use of this talent lasts for Mind Armor Rank minutes, but the adept may dispel it before that time elapses.",
+  "source": "C113"
+ },
+ {
+  "id": "knack-strength-of-bronze-thread-weaving",
+  "name": "Strength of Bronze",
+  "talent": "Thread Weaving",
+  "talentIds": [
+   "thread-weaving"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "STR 14, Dwarf",
+  "step": "N/A",
+  "attribute": null,
+  "action": "N/A",
+  "strain": "1 Blood Magic Damage",
+  "skillUse": "No",
+  "description": "The adept can reduce the negative effects of wearing heavy armor and using a shield. If the adept's total Initiative Penalty due to armor and shields is at least 7, reduce the penalty by 1.",
+  "source": "C114"
+ },
+ {
+  "id": "knack-strength-of-iron-thread-weaving",
+  "name": "Strength of Iron",
+  "talent": "Thread Weaving",
+  "talentIds": [
+   "thread-weaving"
+  ],
+  "requirements": "Rank 9 and Strength of Bronze",
+  "minRank": 9,
+  "restrictions": "STR 16, Dwarf",
+  "step": "N/A",
+  "attribute": null,
+  "action": "N/A",
+  "strain": "1 Blood Magic Damage",
+  "skillUse": "No",
+  "description": "The adept can further reduce the negative effects of wearing heavy armor and using a shield. If the adept's total Initiative Penalty due to armor and shields is at least 6, reduce the penalty by 2 to no less than 5. This replaces the benefit of Strength of Bronze.",
+  "source": "C114"
+ },
+ {
+  "id": "knack-strength-of-steel-thread-weaving",
+  "name": "Strength of Steel",
+  "talent": "Thread Weaving",
+  "talentIds": [
+   "thread-weaving"
+  ],
+  "requirements": "Rank 13 and Strength of Iron",
+  "minRank": 13,
+  "restrictions": "Strength 18, Dwarf",
+  "step": "N/A",
+  "attribute": null,
+  "action": "N/A",
+  "strain": "1 Blood Magic Damage",
+  "skillUse": "No",
+  "description": "The adept can further reduce the negative effects of wearing heavy armor and using a shield. If the adept's total Initiative Penalty due to armor and shields is at least 5, reduce the penalty by 3, to no less than 4. This replaces the benefit of Strength of Iron.\n\nFlare See p. 101 Point Blank Shot See p. 101",
+  "source": "C114"
+ },
+ {
+  "id": "knack-returning-throwing-weapons",
+  "name": "Returning",
+  "talent": "Throwing Weapons",
+  "talentIds": [
+   "throwing-weapons"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "Free",
+  "strain": "1",
+  "skillUse": "",
+  "description": "The adept's thrown weapon returns to them immediately after an Attack test. This does not count for talent usage limits and can be combined with any knack.",
+  "source": "C114"
+ },
+ {
+  "id": "knack-throw-anything-throwing-weapons",
+  "name": "Throw Anything",
+  "talent": "Throwing Weapons",
+  "talentIds": [
+   "throwing-weapons"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "None",
+  "step": "N/A",
+  "attribute": null,
+  "action": "N/A",
+  "strain": "0",
+  "skillUse": "",
+  "description": "The adept uses an object no bigger than twelve inches long as a throwing weapon and does not incur a penalty to the Attack test when hurling the improvised missile (Throwing Objects, Player's Guide, p. 393), but must be able to lift the object. The adept makes a Throwing Weapons test, as normal. If successful, the gamemaster determines the Damage Step of the improvised missile—most objects are Damage Step 1, but some larger or heavier objects may be Damage Step 2 or even 3. Objects hurled using this knack have the same range as a dagger (Player's Guide, p. 232).",
+  "source": "C115"
+ },
+ {
+  "id": "knack-body-blade-unarmed-combat",
+  "name": "Body Blade",
+  "talent": "Unarmed Combat",
+  "talentIds": [
+   "unarmed-combat"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+STR",
+  "attribute": "STR",
+  "action": "Free",
+  "strain": "1",
+  "skillUse": "No",
+  "description": "ne The adept temporarily transforms one of their limbs into a weapon, using the Body Blade Step for damage tests in unarmed combat. The transformation lasts for one attack, but the knack may be used for each unarmed attack during the round. This counts as a weapon for the purposes of targeting, but cannot be disarmed.",
+  "source": "C115"
+ },
+ {
+  "id": "knack-eye-gouge-special-maneuver-unarmed-combat",
+  "name": "Eye Gouge [Special Maneuver]",
+  "talent": "Unarmed Combat",
+  "talentIds": [
+   "unarmed-combat"
+  ],
+  "requirements": "Rank 7",
+  "minRank": 7,
+  "restrictions": "None",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "",
+  "description": "Eye Gouge (Adept, Unarmed Combat): The adept can spend two additional successes on an Attack test to inflict Partial Blindness on the target until the end of the next round. If the target is affected by this ability again in the same conflict, it inflicts Full Blindness. If the damage causes a Wound, the blindness lasts until the Wound is healed.\n\nGive Ground See p. 100",
+  "source": "C115"
+ },
+ {
+  "id": "knack-glide-wind-catcher",
+  "name": "Glide",
+  "talent": "Wind Catcher",
+  "talentIds": [
+   "wind-catcher"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "None",
+  "step": "Rank+WIL",
+  "attribute": "WIL",
+  "action": "Standard",
+  "strain": "2",
+  "skillUse": "No",
+  "description": "The adept can travel farther when using Wind Catcher. Instead of being allowed to move as far horizontally as vertically, they can now move three times as far horizontally as they move vertically.",
+  "source": "C115"
+ },
+ {
+  "id": "knack-flirting-winning-smile",
+  "name": "Flirting",
+  "talent": "Winning Smile",
+  "talentIds": [
+   "winning-smile"
+  ],
+  "requirements": "Rank 4",
+  "minRank": 4,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Sustained",
+  "strain": "0",
+  "skillUse": "",
+  "description": "As the skill, Player's Guide, p. 196.",
+  "source": "C116"
+ },
+ {
+  "id": "knack-seduction-winning-smile",
+  "name": "Seduction",
+  "talent": "Winning Smile",
+  "talentIds": [
+   "winning-smile"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "None",
+  "step": "Rank+CHA",
+  "attribute": "CHA",
+  "action": "Sustained (10 min)",
+  "strain": "0",
+  "skillUse": "",
+  "description": "As the skill, Player's Guide, p. 200.",
+  "source": "C116"
+ },
+ {
+  "id": "knack-craft-blood-charm-patterncraft",
+  "name": "Craft Blood Charm",
+  "talent": "Patterncraft",
+  "talentIds": [
+   "patterncraft"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Nethermancer 5",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "No",
+  "description": "The adept can use Patterncraft to create blood charms.",
+  "source": "C116"
+ },
+ {
+  "id": "knack-craft-common-magic-item-patterncraft",
+  "name": "Craft Common Magic Item",
+  "talent": "Patterncraft",
+  "talentIds": [
+   "patterncraft"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Elementalist 4, Wizard 5",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "No",
+  "description": "The adept can use Patterncraft to create common magic items.",
+  "source": "C116"
+ },
+ {
+  "id": "knack-craft-poison-scout-weaving-thief-weaving",
+  "name": "Craft Poison",
+  "talent": "Scout Weaving, Thief Weaving",
+  "talentIds": [
+   "thread-weaving"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Any Discipline 5",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "No",
+  "description": "The adept can use the Scout Weaving or Thief Weaving to create poisons (and only poisons) as though they had Alchemy and their Half-Magic allows them to identify poisons with a Perception-based Half-Magic test.",
+  "source": "C116"
+ },
+ {
+  "id": "knack-craft-true-pattern-patterncraft-thread-smithing",
+  "name": "Craft True Pattern",
+  "talent": "Patterncraft, Thread Smithing",
+  "talentIds": [
+   "patterncraft",
+   "thread-weaving"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Any Discipline 5",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "No",
+  "description": "The adept can use Patterncraft or Thread Smithing to create thread items.",
+  "source": "C116"
+ },
+ {
+  "id": "knack-create-orichalcum-elementalism-thread-smithing",
+  "name": "Create Orichalcum",
+  "talent": "Elementalism, Thread Smithing",
+  "talentIds": [
+   "thread-weaving"
+  ],
+  "requirements": "Rank 10",
+  "minRank": 10,
+  "restrictions": "Elementalist 9, Weaponsmith 10",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "The non-magical version of this knack can only purify orichalcum, not create it.",
+  "description": "The adept can use Elementalism or Thread Smithing to purify and create orichalcum from True elements.",
+  "source": "C117"
+ },
+ {
+  "id": "knack-design-enchanting-pattern-patterncraft-thread-smithing",
+  "name": "Design Enchanting Pattern",
+  "talent": "Patterncraft, Thread Smithing",
+  "talentIds": [
+   "patterncraft",
+   "thread-weaving"
+  ],
+  "requirements": "Rank 8",
+  "minRank": 8,
+  "restrictions": "None",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "This can only be applied to alchemical magic items and must",
+  "description": "The adept can use Patterncraft or Thread Smithing to design and modify enchanting patterns.\n\nbe learned separately for each different category (e.g. common magic items, healing aids, etc.).",
+  "source": "C117"
+ },
+ {
+  "id": "knack-handle-elements-patterncraft-thread-smithing",
+  "name": "Handle Elements",
+  "talent": "Patterncraft, Thread Smithing",
+  "talentIds": [
+   "patterncraft",
+   "thread-weaving"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Elementalist 4, Weaponsmith 5",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "No",
+  "description": "The adept can use Patterncraft or Thread Smithing to incorporate True elements into magical items, in addition to handling and manipulating them, such as creating elemental coins.",
+  "source": "C117"
+ },
+ {
+  "id": "knack-incorporate-bound-spirit-patterncraft",
+  "name": "Incorporate Bound Spirit",
+  "talent": "Patterncraft",
+  "talentIds": [
+   "patterncraft"
+  ],
+  "requirements": "Rank 6",
+  "minRank": 6,
+  "restrictions": "Elementalist 6, Nethermancer 5",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "No",
+  "description": "The adept can use Patterncraft to incorporate spirits into magic items.",
+  "source": "C117"
+ },
+ {
+  "id": "knack-incorporate-glyph-patterncraft",
+  "name": "Incorporate Glyph",
+  "talent": "Patterncraft",
+  "talentIds": [
+   "patterncraft"
+  ],
+  "requirements": "Rank 5",
+  "minRank": 5,
+  "restrictions": "Any Discipline 5",
+  "step": "",
+  "attribute": null,
+  "action": "",
+  "strain": "",
+  "skillUse": "No",
+  "description": "The adept can use Patterncraft to incorporate glyphs into magic items and create spell matrix objects. The adept must know the appropriate type of matrix for any matrix object they wish to create.",
+  "source": "C117"
+ }
+]

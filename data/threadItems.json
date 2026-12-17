@@ -1,0 +1,2732 @@
+[
+ {
+  "id": "thread-aetrin",
+  "name": "Aetrin",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Warden",
+  "description": "In the last days before the Scourge, a t'skrang Weaponsmith Named Leahr was hired by Ladarrack, t'skrang captain of the river galley Aetritris. He was brought aboard to ensure her crew had the finest weapons as they plied the Serpent just before the kaers closed as the danger presented by Horrors was ever present. Aetrin was the finest creation of his career and it went to Capt. Ladarrack. She called it a noble blade, befitting of her — and so it was. The single edge had a graceful curve and gleamed brilliantly in the light. Her crew could always find her in the din of battle from the flashing light from her sword. Tragically, Ladarrack and nearly all her crew perished where the small community of Javukk once was, all snuffed out by Ubyr. She fought without fear and struck three mighty blows against the Horror, but it was to no avail and Aetrin was lost to the Serpent. Without a thread, Aetrin is a standard, if impressive, broadsword.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the sword.",
+    "deed": "",
+    "effect": "The sword is Damage Step 6."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Social Defense."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name, race, and Discipline of the sword's creator.",
+    "deed": "",
+    "effect": "The sword is Damage Step 7."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Physical Defense."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the Name, race, and Discipline of the first owner and the Name of her ship.",
+    "deed": "",
+    "effect": "The owner gains access to the Noble Blade ability. For 2 Strain as a Simple action, the owner gains +2 to Physical, Mystic, and Social Defense against Horrors and Horror constructs until the end of the next turn."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "Aetrin is forever untarnished and unsullied. The Step of any poison or corrosive (acidic or caustic) affecting the owner is reduced by -5."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn what killed the first owner (including its Name).",
+    "deed": "The owner must kill a Horror more powerful than the owner using this blade. If it does not strike the killing blow, it must Wound the Horror.",
+    "effect": "All the owner's allies within 10 yards now benefit from Noble Blade."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 9."
+   }
+  ],
+  "source": "C177"
+ },
+ {
+  "id": "thread-amulet-of-agamon",
+  "name": "Amulet of Agamon",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 16,
+  "tier": "Warden",
+  "description": "This amulet consists of a ruby gem fastened into a gold setting fashioned in the shape of a scarab. The amulet's red cord boasts a number of smaller gems, all in settings similar to that framing the large gem. The amulet's settings are made of a gold and orichalcum alloy which gives the jewelry an unusual luster and means the metal never needs polishing and cannot be scratched. The magician Agamon hailed from a citadel nestled in the Thunder Mountains and led a party of heroes out into Barsaive shortly after the end of the Scourge. He created this amulet during his travels as a means of storing an additional spell matrix and providing protection during his journeys.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the amulet.",
+    "deed": "",
+    "effect": "The amulet holds a Standard Matrix of rank equal to the thread rank."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Armor."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name and Discipline of the creator.",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Defense."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Mystic Armor."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the Name of the place where the amulet was created and from where the gem originated..",
+    "deed": "",
+    "effect": "The owner gains +1 to Social Defense."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +3 to Mystic Armor."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn what spell glyphs were used in the amulet's creation.",
+    "deed": "",
+    "effect": "The spell matrix is now an Enhanced Matrix."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Mystic and Social Defense."
+   }
+  ],
+  "source": "C178"
+ },
+ {
+  "id": "thread-astral-sextant",
+  "name": "Astral Sextant",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Journeyman",
+  "description": "A globe-shaped copper device about a foot and a half in diameter, the astral sextant contains several nested gears and wheels, all of which spin in a dizzying, mechanical dance. The user activates the machine by pulling a lever mounted on the sextant's side. Opposite the lever is something that might be a directional pointer, but its significance remains unknown unless the user attaches a thread to the sextant, as does the meaning of the whirring, whirring circles within circles. When a thread is attached and the device activated, the user hears it communicate with them in a firm voice from behind one of their ears. The astral sextant is one of many magical instruments developed by the Theran sorcerers of Parlainth in their quest for defense against the approaching Horrors. Parlainth's magicians made many of these useful devices, but the Horrors destroyed most of them during the Scourge. The Horrors hate these devices and go out of their way to smash them to bits. Several astral sextants have been found and more may survive in the ruins.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn this device is called an astral sextant.",
+    "deed": "",
+    "effect": "For 1 Strain as a Standard action, the owner makes a PER + Thread Rank test against the Mystic Defense of each Horror and Horror construct within Thread Rank × 20 yards. If successful, the astral sextant indicates the number of detected targets within the range."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to all PER + Thread Rank tests with the astral sextant and it now indicates the direction of each detected target."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the precise location of the chamber in which the astral sextant was built.",
+    "deed": "",
+    "effect": "The owner gains a +4 to all PER + Thread Rank tests with the astral sextant and the range increases to Thread Rank × 50 yards."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +6 bonus to all PER + Thread Rank tests with the astral sextant and it now indicates the distance to each detected target."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn how many gears the astral sextant contains.",
+    "deed": "",
+    "effect": "The owner gains the Scrutinize Horror special maneuver. Scrutinize Horror (Owner): The owner can spend additional successes on a Perception-based test at a cost of 1 Strain per success. The test must target a Horror or Horror construct's Mystic Defense and the owner must see or astrally sense the target. Each success allows the player to ask a specific question that reveals one of the target's game statistics or abilities. This special maneuver may be used once per round and only affects one target per use."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +8 to all PER + Thread Rank tests with the astral sextant and can use Scrutinze Horror twice per round."
+   }
+  ],
+  "source": "C179"
+ },
+ {
+  "id": "thread-bands-of-fortune",
+  "name": "Bands of Fortune",
+  "type": "Thread Item",
+  "maxThreads": 1,
+  "mysticDefense": 16,
+  "tier": "Warden",
+  "description": "The Bands of Fortune are a mismatched set of bands—a silver circlet, an iron ring, a gold ring, a leather headband, and a bronze forearm brace—first wielded by an adventuring group Named Fortune's Favorites. The group met its end at the hands of a Horror which, ironically, defeated them primarily through its Cursed Luck power. The bands are thought to have been scattered across Barsaive since the demise of their original owners. The bands were the adventurers' group pattern items, but have since taken on additional properties. Each band has become a magical treasure in its own right, and can be used independently of the others. However, the bands can be used only by characters who have woven at least one thread to a group pattern.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the band is one of the Bands of Fortune and must learn the Name of the band.",
+    "deed": "",
+    "effect": "The owner may store a number of Karma points in the band up to the thread rank. The owner may freely transfer Karma between their normal Karma pool and the band as a Standard action and may spend Karma from their band as if it were in their Karma pool."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Defense."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name, Discipline, and race of the original owner of the band.",
+    "deed": "",
+    "effect": "The owner gains +1 to Social Defense."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 Circle to their highest Circle discipline for the purpose of determining their Karma pool."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the Name of the Horror who slew the original owner of the band.",
+    "deed": "",
+    "effect": "The owner may spend 1 additional Karma point on any Action test on which they can normally use Karma. This Karma point must come from those stored in the band."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 Circles to their highest Circle discipline for the purpose of determining their Karma pool."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn the pledge made by the group of the original owner of the band.",
+    "deed": "",
+    "effect": "For 3 Strain, the owner spends all Karma points stored in the band on a single action test for which they can normally spend Karma. Also, as a Standard action, the owner may transfer Karma points to another of the Bands of Fortune if its owner has woven a thread to the same Group True Pattern and is within line of sight, taking 1 Strain per Karma point transferred."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +4 Circles to their highest Circle discipline for the purpose of determining their Karma pool."
+   }
+  ],
+  "source": "C181"
+ },
+ {
+  "id": "thread-blade-of-alemvor",
+  "name": "Blade of Alemvor",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 16,
+  "tier": "Warden",
+  "description": "The Blade of Alemvor is an ancient broadsword of ork design, with numerous small runes and symbols carved into its double-edged blade and chain-wrapped cross-hilt. The pommel is carved in the shape of a claw; it holds a blood-red stone the size and shape of a robin's egg. The blade looks battered and used, but retains a sharp edge. The blade was wielded by the ork Warrior and Wizard, Alemvor, in the years just before the Scourge. Alemvor lived in the ancient kingdom of Cara Fahd in Barsaive's southern reaches and was renowned for his keen mind as well as his skill at swordplay. Alemvor spent much of his career as an adventurer fighting the Horrors that were appearing in increasing numbers in the years before the kaers were sealed. He researched many spells and gathered arcane knowledge to preserve it during these dark years, and he studied the Horrors he fought to learn more about them. Alemvor's fate is unknown. None of the kaers in the region of Cara Fahd claim to have housed him during the Scourge; most Barsaivians therefore assume the great hero failed to seek the safety of underground shelter and perished. Alemvor's sword was discovered a few years ago by a band of adepts, the Talons, in the lair of the Horror, Shastuk-Lor. The slain Horror was in no position to reveal how it had come by the blade, but scholars at the Great Library of Throal were able to accurately identify the sword as Alemvor's based on descriptions of the weapon in ork legend and from the ork script along the flat of the blade. A human Named Karim, a Swordmaster of the Talons, wielded the Blade of Alemvor for several years before it was stolen from him by thieves in the employ of an ork Wizard. This Wizard, Grole the Gray, desired the sword for its magical lore. As the most common story goes, Grole traded the blade to a Horror as part of a poorly arranged deal that ended with the Wizard's death at the hands of the vengeful Talons. The Horror is said to have vanished with the sword; no one knows the blade's current whereabouts. The Blade of Alemvor is a powerful magical item as well as a repository of much of Alemvor's accumulated magical knowledge. The runes and symbols etched into the blade are the formulae for various spells the ork Wizard wished to preserve: Astral Sense, Energy Shield, Evolved Consciousness, Iron Hand, Mage Armor, and/or any other spells the gamemaster wishes the blade to contain. These spells can be learned by studying the runes. With no threads attached, the Blade of Alemvor is a normal broadsword.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the sword.",
+    "deed": "",
+    "effect": "The sword holds a Standard Matrix of a rank equal to the thread rank."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 6."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn Alemvor's history up until the time of the Scourge.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Spellcasting."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +1 bonus to Thread Weaving tests."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must have a new spell engraved on the blade of the sword.",
+    "effect": "At the owner's command, the sword sheds a silvery-blue radiance that illuminates the surrounding area in a 6-yard radius, like a dim torch. For 1 Strain, the owner may cast the Divine Aura spell. They may use either their Spellcasting talent or PER + thread rank."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 7."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must discover Alemvor's fate.",
+    "effect": "The spell matrix is now an Enhanced Matrix."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 9."
+   }
+  ],
+  "source": "C182"
+ },
+ {
+  "id": "thread-blood-sworn-lattice",
+  "name": "Blood Sworn Lattice",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Warden",
+  "description": "This armor is made up of fine crystal links, which afford greater protection than crystal ringlet and better mobility than crystal plate. It shines brightly when struck by light, causing shining patterns to emerge across the surface. Little is known regarding where the style originated, though it's most commonly attributed to an elf kingdom outside of Barsaive, or a dwarf nation lost during the Scourge. Crystal Lattice is possibly the finest work of a once-renowned dwarf Weaponsmith from before the Scourge, Pethea of Krencha. She fashioned this armor for her love, Dellais of Wyrm Wood, as a symbol of their everlasting bond and to honor becoming blood-sworn together. Their exploits at the time were a thing of legend, but none more so than holding the army of Grengish at bay, until the combined dwarf and elf forces could put an end to the uprising. While that may have been the most famous exploit of their youth, it was after their retirement from adventuring the pair made their greatest impact. The improved relations they helped foster between their respective peoples was their lasting legacy. Without a thread attached, it is Physical Armor 5, Mystic Armor 5, Initiative Penalty 3, and weighs 60 lbs.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the armor.",
+    "deed": "",
+    "effect": "The armor is Physical Armor 6."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Mystic Armor 6."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of who crafted the armor.",
+    "deed": "",
+    "effect": "The owner may store a number of Karma points in the armor up to the thread rank. The owner may freely transfer Karma between their normal Karma pool and the armor as a Standard action and may spend Karma from the armor as if it were in their Karma pool."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Physical Armor 7."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn who was the first owner.",
+    "deed": "",
+    "effect": "The owner can use the Lattice Ward ability as a Free action. After the wearer is hit by an attack, but before damage is determined, they may spend a Karma point stored in the armor to add their Karma Die to either Physical or Mystic Armor. When the owner uses this ability, a lattice of magical energy appears where the attack will hit immediately before the impact and strengthens the area before dissipating. This ability can be used a number of times per round equal to the thread rank."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Mystic Armor 7."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn the nature of the first owner and crafter's relationship and of their legacy.",
+    "deed": "",
+    "effect": "The armor is Physical and Mystic Armor 8."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "Lattice Ward can be used to protect allies within 4 yards. Each use of Lattice Ward protects one ally, though multiple allies may be protected in a round. Karma points are spent by the owner and use the owner's Karma Die. The armor is Initiative Penalty 2."
+   }
+  ],
+  "source": "C184"
+ },
+ {
+  "id": "thread-bloody-ribbons",
+  "name": "Bloody Ribbons",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Warden",
+  "description": "Prior to the Scourge, it was popular in northern Barsaive to braid ribbons into long hair, particularly among elves and windlings. Each set of ribbons is woven in a particular pattern, revealing both the town or region, and the particular weaver or weaving collective. The pattern on this particular set of blood red, satin ribbons is a repeating chain of linked squares that stands out slightly on the surface. Luresthiel, an elf war leader, was the first owner of these ribbons and they became her signature on the battlefield. Her ferocity was nearly unmatched and her wrath was terrible. More than one opponent surrendered merely at the sight her long, red ribbons flowing in the wind. What was once a war-torn and tumultuous area gained a strained peace due to her tireless efforts. Her reputation was fierce, but honorable. However, when the village she once called home was sacked and razed, the bodies of her parents and beloved sister callously hung from branches she played in as a child, something in Luresthiel snapped. She cut a bloody swathe of vengeance through the nearby ork tribes, believing them to be responsible for the heinous deed. It was only when an ork Warrior, Gerjen, stood up to Luresthiel and challenged her to be the woman Gerjen had admired, to see the truth of what she was doing and how she had been used, did she stop. The legend says they became blood sisters that day, with Luresthiel passing on one of her ribbons to the ork. Together, they unraveled the plot to ruin her reputation and once more plunge the region into strife. From that day, they were inseparable sisters in battle. Before Gerjen passed from old age, she extracted a promise from her blood sister to find another worthy adept and pass the ribbon along, and for the ribbons to always bind two together.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the ribbons",
+    "deed": "",
+    "effect": "The owner gains +1 to Damage tests (this does not include Effect tests)."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Attack tests (this does not include Spellcasting tests)."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the first owner.",
+    "deed": "",
+    "effect": "The owner gains +1 to Initiative tests."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Damage tests (this does not include Effect tests)."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must learn where the ribbon was originally crafted.",
+    "effect": "The owner gains +2 to Attack tests (this does not include Spellcasting tests)."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Initiative tests."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn the tale of Luresthiel and Gerjen.",
+    "deed": "They must have been given a ribbon as a gift, or give a ribbon as a gift. Effects at and beyond this rank only provide benefits if two threads are attached to this thread item and a blood oath is sworn between each owner. Key Knowledge: The owner must learn the tale of Luresthiel and Gerjen.",
+    "effect": "The owner can use the Blood Sisters ability once per day as a Simple action. This ability grants the other owner one of their Recovery tests, which is made by the target immediately using the donor's Recovery Step. For 1 Strain each, the donor can spend Karma points on this Recovery test equal to the thread rank. This ability may only be used in combat and the target does not have to be conscious."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +3 to Attack and Damage tests (this does not include Effect or Spellcasting tests). BRACERS OF FIREWIND These two golden arm bracers were wielded by the legendary Elementalist Aras Firewind, renowned before the Scourge for her prowess with spells of fire and air. The details of her demise, rumored to have occurred during the final days before the Scourge, remain a mystery. Her bracers are almost always found together and circumstance brings them back when separated. Fire Bracer Maximum Threads: 2 Mystic Defense: 16 Tier: Warden The ruby-studded Fire bracer features ornate engravings and images of flames."
+   },
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the bracer.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Spellcasting."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Physical Defense"
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn where the bracer was created.",
+    "deed": "",
+    "effect": "The owner can use the Fire Bolt ability as a Standard action. For 1 Strain, the owner can throw a bolt of fire up to 20 yards away. The owner makes a Spellcasting or PER + thread rank test against the target's Mystic Defense. If successful, the owner makes a WIL+4 (+2 for each additional success) Damage test, Physical Armor protects."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "Fire Bolt does WIL+6 damage."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must locate the original fire spirit Aras Firewind summoned when she created the bracer and then convince the spirit to give its blessing to the continued use of the bracer.",
+    "effect": "The owner can use the Fire Shield ability as a Free action once per round. For 2 Strain, the owner may summon a burning shield in front of them. This effect may only be used against close combat attacks and must be used prior to the Attack test. It also may not be used if the owner is Blindsided or Surprised. After the owner is successfully attacked, they make a WIL+2 Damage test against the attacker, Physical Armor protects."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Spellcasting."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must find out what became of Aras Firewind and pay tribute to her memory at the site of her demise.",
+    "effect": "The owner gains +2 to Physical Defense and Fire Shield does WIL+4 damage."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "Fire Bolt does WIL+8 damage and Fire Shield does WIL+6 damage. Wind Bracer Maximum Threads: 2 Mystic Defense: 16 Tier: Warden The sapphire-studded Wind bracer features ornate engravings and images of clouds and storms."
+   },
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the bracer.",
+    "deed": "",
+    "effect": "The owner gains a +1 bonus to Thread Weaving tests."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Defense."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn where the bracer was created.",
+    "deed": "",
+    "effect": "The owner can use the Air Bolt ability as a Standard action. For 1 Strain, the owner can throw a bolt of air up to 20 yards away. The owner makes a Spellcasting or PER + Thread Rank test against the target's Mystic Defense. If successful, the owner makes a WIL+4 (+2 for each additional success) test, which becomes the Knockdown difficulty the target must resist."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner now makes a WIL+6 test for the Air Bolt."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must locate the original air spirit Aras Firewind summoned when she created her bracers. The owner must then convince the spirit to give its blessing to the continued use of the bracer.",
+    "effect": "The owner can use the Wind Shield ability as a Free action. For 2 Strain, the owner may summon strong gusts of wind which surround and protect them. The owner gains +4 to Avoid Blow until the end of the round. This effect is incompatible with the Winds of Deflection spell."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to Thread Weaving."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must find out what became of Aras Firewind and pay tribute to her memory at the site of her demise.",
+    "effect": "The owner gains +2 to Mystic Defense and now makes a WIL+6 test for Air Bolt."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner now makes a WIL+8 test for the Air Bolt and gains +6 to Avoid Blow for Wind Shield."
+   }
+  ],
+  "source": "C185"
+ },
+ {
+  "id": "thread-crystal-bulwark",
+  "name": "Crystal Bulwark",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 12,
+  "tier": "Journeyman",
+  "description": "This crystal raider shield was reinforced with steel and true earth during the construction. The face bears the device of a long forgotten military unit, while the back features messages to loved ones in a variety of languages and writing styles.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the shield.",
+    "deed": "",
+    "effect": "The shield is Physical Defense +3."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The shield is Mystic Defense +3."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name and history of the military unit with which the shield was associated.",
+    "deed": "",
+    "effect": "For 1 Strain, the owner gains a +3 bonus to a Knockdown test."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 Circle to a Discipline of their choice for the purpose of determining Durability."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must engrave the shield with a sincere message to a loved one that their adventures have separated them from for a significant length of time.",
+    "effect": "When using the Defensive Stance combat option, the penalty to all tests is reduced to -2."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 Recovery test."
+   }
+  ],
+  "source": "C189"
+ },
+ {
+  "id": "thread-crystal-spear",
+  "name": "Crystal Spear",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Journeyman",
+  "description": "(Warden) Crystal spears were created by troll Weaponsmiths in ancient times to arm crystal raiders in their attacks against Theran ships. No one knows how many were created or remain intact. Crystal spears typically came as an honorary gift for an individual troll as a reward for their accomplishments, and were awarded prior to a major assault. As the name indicates, these magical items are spears made of solid crystal. The shafts of the spears are pentagonal and polished to a fine sheen. The magic of the spear keeps its crystal blade razor sharp, despite its rough finish. Some of these spears are more powerfully enchanted than others. In this case, they are Warden tier and possess eight thread ranks, instead of the six thread ranks Journeyman tier crystal spears possess. With no threads attached, the crystal spear is a troll-sized spear: Size 4, Damage Step 5, Strength minimum 12, Weight: 4 lbs, Short Range: 2-10, and Long Range: 11-20.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the spear.",
+    "deed": "",
+    "effect": "The spear is now Damage Step 6."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "The owner must learn the Name of the spear's creator.",
+    "deed": "",
+    "effect": "The spear is now Damage Step 7."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the troll Sky Raider for whom the spear was created (the spear's first owner).",
+    "deed": "",
+    "effect": "The spear is now Damage Step 8."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +1 bonus to Initiative."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn for what historic assault the spear was crafted.",
+    "deed": "",
+    "effect": "The owner can use the Crystal Defense ability as a Simple action. For 2 Strain, the spear glows a pale blue and the owner gains +2 to Physical and Mystic Defense until the end of the round."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner can use the Crystal Attack ability as a Free action. For 1 Strain, the spear glows bright red and the owner gains a +3 bonus a Damage test with the spear. The spear glows a bright red when this bonus is in effect."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must make a pilgrimage to the trollmoot to which the spear's creator, and most likely, first owner, belonged. At the trollmoot, the owner must swear a Blood Oath with the trollmoot's leader. The damage taken for this cannot be healed until the owner no longer has a thread attached to the spear. If the owner violates the Oath, the spear immediately shatters and is destroyed beyond repair.",
+    "effect": "The spear now inflicts +3 damage points for each additional success on an Attack test."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "The owner must command an airship in an attack. During the attack, they must invoke the Names of the weapon's creator, the original owner, and the trollmoot from which they came.",
+    "effect": "The owner can use the Crystal Command ability as a Standard action. For 5 Strain, the owner can cause fear in their enemies and rally their own troops. This effect causes the spear to glow bright white, the light pulsing like a heartbeat. All the owner's allies within 20 yards receive the following: a +1 bonus to Initiative and Attack tests and +1 to Physical, Mystic, and Social Defenses. The effect lasts for a number of rounds equal to the thread rank."
+   }
+  ],
+  "source": "C190"
+ },
+ {
+  "id": "thread-dennas-brooch",
+  "name": "Denna's Brooch",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 16,
+  "tier": "Warden",
+  "description": "Denna was an elf Elementalist who lived in Wyrm Wood before the Scourge. Though she left Wyrm Wood to find more reliable protection against the Horrors, she remained loyal in mind and heart to the elven court, hoping it would survive the coming devastation. Determined to help if she could, Denna studied elemental wood and its magics. Before she left Wyrm Wood, Denna's father, one of Queen Alachia's advisors, gave her this brooch to remind her of her home. After leaving Wyrm Wood, Denna became a known scholar of the history of the elven nations, recording a history of the elven court from the time of the Schism to the (then) present. Denna's Brooch is made of silver edged with fine gold. The shape of the brooch is an inverted triangle, two inches to each side. In the center of the triangle is a starburst fashioned from red jewels.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the brooch.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Spellcasting."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +1 bonus to Thread Weaving tests."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of Denna's father.",
+    "deed": "",
+    "effect": "The owner gains a +1 bonus to Summoning and Elemental Tongues tests against Wood elemental spirits."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +1 rank to Willforce."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must travel to the site of Denna's home within Wyrm Wood, now Blood Wood, and remain there for five days and nights. During this time, the owner can take no action against any living denizen of the Blood Wood.",
+    "effect": "The owner gains a +2 bonus to any Research or Knowledge tests they make regarding Barsaive history."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to any Research or Knowledge tests they make regarding the history of the elven court or its legends."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn where Denna traveled after leaving Wyrm Wood.",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Spellcasting and +2 to Thread Weaving tests."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to Summoning and Elemental Tongues tests against Wood elemental spirits and +2 ranks to Willforce."
+   }
+  ],
+  "source": "C192"
+ },
+ {
+  "id": "thread-devastator-spear",
+  "name": "Devastator Spear",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Warden",
+  "description": "Frightening in appearance, this spear is an eight-foot length of dark brown wood lined with runes that depict its origins. Rumor claims the spear was constructed using the blood of a Horror as the source of its enchantment. The tip of the spear is made of chiseled obsidian, polished to a blinding sheen. The magic of the spear maintains the shine of its tip, which never dulls. Despite its appearance and size, with no threads woven to it, the spear has the same characteristics as a normal spear, including throwing range.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the spear.",
+    "deed": "",
+    "effect": "The spear is Damage Step 5."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Attack tests with the spear."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the first victim slain by the spear.",
+    "deed": "",
+    "effect": "The owner gains +1 to Physical Defense."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The spear is Damage Step 6."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must defeat a worthy creature in single combat using the Devastator Spear as their only weapon (including no unarmed combat and no spells).",
+    "deed": "",
+    "effect": "The owner gains +2 Attack tests with spear."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Physical Defense."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn the Name of the Horror whose blood was used in the construction of the spear.",
+    "deed": "",
+    "effect": "When thrown, the spear splits into a number of spears up to the thread rank; the owner may choose to throw fewer than the maximum number of spears. These spears may be targeted against one opponent, or against different opponents. The owner makes a Throwing Weapons test against the highest Physical Defense among the targets. The result of this test applies to all the spears - all either hit or miss with the same number of successes (except for active defenses, such as Avoid Blow). After the attack, only one spear remains and returns to the owner's hand; all others disappear. Each spear created in this fashion costs an additional Strain; e.g. the first spear causes 1 Strain, the second 2 Strain (total of 3), the third 3 Strain (total of 6) and so on."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +4 to Attack tests with the spear."
+   }
+  ],
+  "source": "C193"
+ },
+ {
+  "id": "thread-dragon-mail",
+  "name": "Dragon Mail",
+  "type": "Thread Item",
+  "maxThreads": 1,
+  "mysticDefense": 18,
+  "tier": "Master",
+  "description": "Dragon Mail is a suit of 6 to 8 layers of chain mail woven from an extremely fine wire and forged of a black metal unlike any commonly worked metal in Barsaive. The suit is tailored for an ork or perhaps a human, though an elf could also wear it comfortably. Astral examination of the armor or a successful Item History test against the armor's Mystic Defense reveals it is saturated with dragon or dragon-like magic. This unique chain mail suit was created by a great dragon for one of their servants to wear while in ork-form. The suit was designed to enable the owner to resist the magic of other great dragons. The original owner unfortunately came to believe the armor had made them immune to dragon attacks and became arrogant in their power. They were killed for insubordination by the dragon who made the armor. Without a thread woven to it, the armor is a suit of chain mail with the same statistics of a set of standard chain mail (Player's Guide, p. 335). The armor cannot be damaged or destroyed by the Dragon Breath power.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the armor (recommended: Tra'kir Elthro, the draconic words for \"dragon-proof\").",
+    "deed": "",
+    "effect": "The armor is Physical Armor 8."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Initiative Penalty 2."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the first owner of the armor.",
+    "deed": "",
+    "effect": "The armor is Mystic Armor 1."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Physical Armor 9."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the Name of the dragon who created the armor.",
+    "deed": "",
+    "effect": "The owner gains +2 to Mystic Armor against attacks made by dragons and drakes."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +4 to Mystic Armor against attacks made by dragons and drakes."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn the person for whom the armor was created, and that they were killed by a dragon.",
+    "deed": "The owner must swear a blood oath to serve a great dragon.",
+    "effect": "The owner and the dragon to whom the owner swore a blood oath may store a number of Karma points in the armor up to the thread rank. As a Free action, the owner may spend a Recovery test to access the dragon's karma, spending a point of it and adding the dragon's karma die (typically Step 10) to any test the owner makes. The owner is also immune to the Venom dragon power."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Physical and Mystic Defense against dragons and drakes."
+   },
+   {
+    "rank": 9,
+    "keyKnowledge": "The owner must learn why the dragon created the armor.",
+    "deed": "",
+    "effect": "The owner may increase the quality of the armor's protection by binding it to themselves in a blood magic ritual that causes 2 Blood Magic Damage. If the ritual is performed, additional damage from extra successes is reduced by 1 per success, to a minimum of 1 per success. This includes spells and other powers in addition to physical attacks. The Blood Magic Damage can be healed a year and a day after the owner no longer has a thread attached to the armor."
+   },
+   {
+    "rank": 10,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Physical Armor 10 and Mystic Armor 2."
+   }
+  ],
+  "source": "C194"
+ },
+ {
+  "id": "thread-earthshatter-hammer",
+  "name": "Earthshatter Hammer",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 10,
+  "tier": "Journeyman",
+  "description": "This warhammer is constructed entirely of stone reinforced with True earth. The head is elaborately fashioned, but still practical, and decorated with intricate runes of the Scythan dialect. These runes continue down the haft to create a suitable grip for the wielder. After a thread is attached to the hammer, the runes glow just before impact. As the thread rank increases, so does the intensity of the glow.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the warhammer.",
+    "deed": "",
+    "effect": "The warhammer is Damage Step 8."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 Circle to a Discipline of their choice for the purpose of determining Durability.."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the creator of the warhammer.",
+    "deed": "",
+    "effect": "Barriers do not reduce the damage of the warhammer."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The hammer is Damage Step 9."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn from where the stone and True earth used to create the warhammer were quarried.",
+    "deed": "",
+    "effect": "The owner can use the Broken Earth ability as a Standard action. For 3 Strain, the owner strikes the earth with the hammer and cause the ground radiating 10 yards in front of them to buckle, crack, and open into yawning fissures. Anyone standing on the ground must make a Knockdown test against a Difficulty Number equal to the owner's STR + thread rank. Movement costs within the affected area are doubled. This ability may be used once per day."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The hammer is Damage Step 10."
+   }
+  ],
+  "source": "C196"
+ },
+ {
+  "id": "thread-enchanters-table",
+  "name": "Enchanter's Table",
+  "type": "Thread Item",
+  "maxThreads": 3,
+  "mysticDefense": 18,
+  "tier": "Master",
+  "description": "The object commonly referred to as the Enchanter's Table is a long, lacquered, dark cherry, wooden bench. It has a large work area with drawers underneath, and a built-in basin. The basin is a shimmering, milky material, and almost impossibly smooth. It reflects light curiously, particularly when filled with water or other liquids, and is just translucent enough to cast shadows underneath when exposed to bright light. This item has been coveted by enchanters for centuries, perhaps even millennia. Its origins are a mystery and it isn't unheard of for it to trade hands against the owner's wishes. While the task of stealing a large table is daunting, the table itself is always lovely, but banal. It's the basin that brings the magic to the table. The truth about the table and the basin is a closely guarded secret — no one wants to spread the word just how easy it is to steal this potent artifact. Notes from owners who have carefully studied the basin indicate the magic is unlike anything they have seen before. Not that the powers are completely alien, just they are arranged in wholly unfamiliar ways. A Theran Wizard and self-styled expert pertaining to the table from long ago, Yung, believes the basin's True Name, Gywrthyn's Eye, is not a euphemism, but an empirical statement. Specifically, the basin was crafted from the eye of Gywrthyn. What exactly Gywrthyn might be is a mystery, though Yung's favorite theory was a great dragon. A competing theory is a Horror, though the connotations that raises make it significantly less popular with owners of the table. The table has some interesting properties outside of what it offers its owner. One, it often finds its way through circumstance into the hands of powerful magicians more than willing to make use of its powers. The level of coincidence involved can be staggering. Another is the table in which it is set. No matter how it may start, it always ends up looking very similar. Lavishly decorated tables are soon worn down, or replaced, and those too small are expanded or replaced. Events always conspire to produce the same setting for the basin. To use any powers of the table, the owner must anoint themselves with liquid from the basin. This can be as simple as rinsing hands, or more elaborate. Once so anointed, the owner gains the benefits of the table until dusk or dawn, whichever comes first. The owner may anoint themselves again, if they have access. The owner may also anoint others up to the owner's thread rank. This grants them the bonuses as if they were the owner for the duration, but does not provide access to Karma stored in the table, or the Blood Pattern ability. Thera was the last known location of the table, where it passed through various hands over time, but the current whereabouts of the table are unknown. However, it is surmised the table has found its way into the hands of the Denairastas family of Iopos. If this is true, little good has almost certainly come of it and it will only get worse over time. While not stated outright and which will not be revealed through Item History or similar abilities, the owner must enact alterations to the table at each thread rank, moving it ever closer to the ideal form for the basin. Events will conspire to help this process along and the owner feels a small compulsion to do so, and nagging guilt if they fail to do so. Failure almost certainly causes the owner to lose the basin in some fashion.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "",
+    "deed": "The owner must construct a suitable table in which to set the basin.",
+    "effect": "The owner gains +1 to Alchemy, Patterncraft, and Thread Weaving tests for the purposes of enchanting."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner may store a number of Karma points in the basin up to the thread rank. The owner may freely transfer Karma between their normal Karma pool and the basin as a Standard action, and may spend Karma from the basin as if it were in their Karma pool. Karma stored in the basin is shared between owners, but each owner uses their personal Karma Step."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the basin.",
+    "deed": "",
+    "effect": "The shimmer and eddies of the liquid in the basin gives insight when the owner gazes into it, giving the owner a +2 bonus to Knowledge tests. This bonus increases to +3 if the contents of the basin are symbolically appropriate to the Knowledge test and the owner anointed themselves with it."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Alchemy, Patterncraft, and Thread Weaving tests for the purposes of enchanting."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the Name of the basin's creator.",
+    "deed": "",
+    "effect": "Blood is well known as a powerful source of magic, particularly for enchanting. The basin stores this blood magic for use in breathing life into a True Pattern. This Blood Pattern can be used in two ways. First, the owner can take damage equal to their Wound Threshold (causing a Wound) and drip the blood into the basin. This must be done every day, consistently and immediately after either dusk or dawn, following the moon cycle from new moon to new moon. After the lunar month, the basin has accumulated one Wound. The second fashion involves sacrificing a Namegiver over the basin and draining their blood into it. This provides a number of Wounds equal to the Namegiver's Recovery tests. Regardless of the method, the basin can store a number of Wounds equal to the thread rank, and all owners add to and use from the same pool. These Wounds may be spent to meet the blood magic criterion for enchanting. The blood spilled in the basin is absorbed, giving it a slightly pink hue until dusk or dawn, whichever comes first."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "The owner must have stored at least one Wound in the using of the Blood Pattern ability.",
+    "effect": "The owner gains +3 to Alchemy, Patterncraft, and Thread Weaving tests for the purposes of enchanting."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn about the original table constructed for the basin, where the materials came from, what it looked like, etc.",
+    "deed": "",
+    "effect": "The owner may spend an additional Karma point on any enchanting test. This additional Karma point must come from the basin. Wounds from Blood Pattern may be spent to improve Karma used in this fashion, using the thread rank as the Karma Step instead of the owner's Karma Step. Additionally, the bonus from Rank Three increases to +4, or +6 with appropriate symbolism."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "The owner must obtain some physical connection to the original table, whether it is a part of the table, materials from the same source, etc., and incorporate it into the current table for the basin.",
+    "effect": "The owner gains +5 to Alchemy, Patterncraft, and Thread Weaving tests for the purposes of enchanting."
+   },
+   {
+    "rank": 9,
+    "keyKnowledge": "The owner must learn the origins of the basin.",
+    "deed": "",
+    "effect": "Wounds from Blood Pattern may be spent to significantly reduce the time required for enchanting activities. Spending a Wound in this fashion allows the owner to make tests to create or modify enchanting patterns, and enchant non-thread items in one day, as the owner becomes possessed by the knowledge contained within the basin. The time to enchant a thread item is reduced by 9 days per Wound, to a minimum of 1 day per tier."
+   },
+   {
+    "rank": 10,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +7 to Alchemy, Patterncraft, and Thread Weaving tests for the purposes of enchanting."
+   }
+  ],
+  "source": "C197"
+ },
+ {
+  "id": "thread-farlisss-dagger",
+  "name": "Farliss's Dagger",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Journeyman",
+  "description": "Farliss the Great once wielded this dagger. A Troubadour in the time before the Scourge, Farliss told stories describing the legends of the Martyr Scholar and Jaron the Everliving. In the early days of the Scourge, Farliss traveled all across the province battling Horrors. Farliss fought a series of confrontations with a Horror Named R'Ishann. Though he was constantly searching for a way to finally defeat the Horror, Farliss only obtained the dagger, which he learned was destined to destroy Horrors, between their final two battles. Farliss managed to Wound the Horror with the dagger. At the end, when he was forced to retreat into a kaer, he chose to join the village of Tardim. Farliss's Dagger has an ebony handle distinguished by a deep blue gem set in its pommel. The blade is made of shining steel, with blackened runes etched on either side. Without any threads woven to it, it has the same characteristics as a normal dagger.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the dagger.",
+    "deed": "",
+    "effect": "The owner can use the Scour Area ability as a Simple action. They can now detect the presence of Horrors and Horror constructs. For 2 Strain, the owner makes an Awareness test against the lowest Mystic Defense of Horror and Horror constructs within thread rank × 10 yards. If the test succeeds, the gem in the pommel of the dagger glows a faint blue for one minute. This ability does not provide direction or exact distance to the Horror and/or construct, but simply indicates it is nearby."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "The owner must learn where Farliss lived during the Scourge, and how he died.",
+    "deed": "",
+    "effect": "While the gem in the pommel glows, the owner gains a +1 bonus to Attack and Spellcasting tests against Horrors and Horror constructs."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the Horror from whom Farliss drew blood while using the dagger.",
+    "deed": "",
+    "effect": "While the gem in the pommel glows, the owner gains a +1 bonus to Damage and Effect tests against Horrors and Horror constructs."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "While the gem in the pommel glows, the owner gains a +2 bonus to Attack and Spellcasting tests against Horrors and Horror constructs."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "While the gem in the pommel glows, the owner gains a +2 bonus to Damage and Effect tests against Horrors and Horror constructs."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner can use the Scour Horror special maneuver. Scour Horror (Owner): The owner may spend additional successes on an Attack or Spellcasting test to reduce the Wound Threshold of all affected Horrors and Horror constructs by 2 for each success until the end of the next round."
+   }
+  ],
+  "source": "C200"
+ },
+ {
+  "id": "thread-forest-robes",
+  "name": "Forest Robes",
+  "type": "Thread Item",
+  "maxThreads": 1,
+  "mysticDefense": 14,
+  "tier": "Journeyman",
+  "description": "Before the Scourge, forest robes were popular among the elf magicians of Wyrm Wood, Shosara, and other major elf settlements. Though most favored by Elementalists, the robes were worn by followers of all magician Disciplines. Forest robes take their collective name from the woodland patterns with which they are decorated. Additionally, individual robes were often Named after their creator or owner. Typically, robe patterns appear three-dimensional, as if one might reach inside and touch branches and leaves. Each robe looks slightly different from every other; the designs often depict the native forest of the creator or wearer, or display a jewelers' collage of branches, leaves, and vines. A forest robe can be worn over armor without any ill effects.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the robe.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Spellcasting."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Armor."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn when and where the robe was created.",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Defense."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Mystic Armor."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the Name of the robe's creator.",
+    "deed": "",
+    "effect": "The robe contains a spell matrix of rank equal to the thread rank. This spell matrix is a Standard Matrix for most spells. If the spell attuned to the spell matrix has the Wood keyword, the spell matrix unfolds and reveals an Enhanced Matrix."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner may hide up to four objects in the robe, no greater than 6 feet long and 3 feet wide. The robe wraps itself around the hidden objects and they disappear into the pattern of the robe. For 1 Strain, the owner makes Thread Weaving test against a Difficulty Number equal to the number of objects hidden in the robe + 9. If successful, the object is hidden within the robe. The wearer can remove an object from the robe anytime they want. However, replacing the object costs 1 Strain and requires another successful Thread Weaving test. Characters other than the owner can only remove objects from the robe (assuming they know they are hidden) by achieving two successes on a Willpower test against the robe's Mystic Defense (14). The robe's Mystic Defense is used as the Detection Difficulty for noticing objects hidden within its pattern."
+   }
+  ],
+  "source": "C201"
+ },
+ {
+  "id": "thread-gauntlets-of-graaneel",
+  "name": "Gauntlets of Graaneel",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 16,
+  "tier": "Warden",
+  "description": "This gauntlet is a massive affair of black steel and dark living crystal. It is constructed of heavy plates and crushing surfaces, and simply too massive and immovable to wear and use until a thread is woven to it. With a thread attached, the fingers maintain enough dexterity for basic functionality, but any form of fine manipulation is beyond them; it is incompatible with wielding a weapon or shield. The gauntlet automatically resizes to fit the owner, though the default size is only appropriate for an obsidiman.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the gauntlet.",
+    "deed": "",
+    "effect": "While worn, the gauntlet acts as a crystal raider shield on the arm of the owner (+2 Physical and Mystic Defense, Initiative Penalty 2). The owner also gains +1 to Physical Armor."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Avoid Blow, easily deflecting attacks with the massive gauntlet."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the first owner, Graaneel.",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Armor."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Avoid Blow."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn of Ahnu's liferock, including the Name, location, and current status.",
+    "deed": "",
+    "effect": "The owner gains the Crushing Grip special maneuver. Crushing Grip (Owner, Ebony): The owner can spend an additional success (two against a natural weapon, or a weapon Size 2 or smaller) on an Avoid Blow, Disarm, or Riposte test and 2 Strain to grab and damage the weapon by making a Strength test with a bonus equal to the thread rank against the weapon's Damage Step. If successful, the Damage Step is reduced by 1 for each success. If it is used against a natural weapon, the Difficulty is the opponent's Toughness Step and causes a Wound if the test is successful (this does not reduce the Damage Step). Thread items cannot be permanently destroyed with this ability. The Strength test may not be improved or replaced by talents. This special maneuver may be used once per round."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +3 ranks to Avoid Blow."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must be Blood Sworn to the owner of Ivory. Deed: The owner must be accepted as an honorary member of a liferock.",
+    "effect": "The owner gains the Head Ringer special maneuver and Crushing Grip may be used twice per round. Head Ringer (Owner, Close Combat): The owner may spend two additional successes on an Attack test and 2 Strain to deliver a stunning blow to the target, causing them to be Harried until the end of the next round and suffer an additional -3 penalty to Initiative."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Physical and Mystic Armor. Ivory Maximum Threads: 2 Mystic Defense: 16 Tier: Warden The gauntlet is a sleek affair of highly polished steel and opalescent living crystal. Constructed of small plates and smooth surfaces, the crystal appears asymmetrical from under the metal as though musculature. The gauntlet automatically resizes to fit the owner, though the default size is only appropriate for an obsidiman."
+   },
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the gauntlet.",
+    "deed": "",
+    "effect": "The owner gains +1 to Physical Armor."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Initiative tests."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the first owner, Ahnu.",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Armor."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to close combat Attack tests."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn of Ahnu's liferock, including the Name, location and current status.",
+    "deed": "",
+    "effect": "The owner can use the Brilliant Cut ability as a Simple action. For 1 Strain, additional successes from close combat Attack tests against targets with a lower Initiative result do +1 damage (typically +3 damage) until the end of the round."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Avoid Blow."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must be Blood Sworn to the owner of Ebony. Deed: The owner must help a displaced Namegiver find a new home.",
+    "effect": "The owner gains the Dizzying Blow special maneuver. Dizzying Blow (Owner, Close Combat): The owner may spend two additional successes on an Attack test and 2 Strain to deliver a stunning blow to a target with a lower Initiative result, causing them to be Harried until the end of the next round. If the character using Ebony is adjacent to the opponent, they may change the target of any attacks to themselves and Crushing Grip requires one less additional success to use against that opponent."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to close combat Attack tests and Initiative tests."
+   }
+  ],
+  "source": "C203"
+ },
+ {
+  "id": "thread-harlequin-bow",
+  "name": "Harlequin Bow",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Warden",
+  "description": "This elven warbow is fashioned from a combination of white and black woods. Their usage creates a fascinating pattern in contrasts. Careful examination of the surface reveals intricate geometric carvings on the otherwise glossy surface. Once a thread is attached, the combination of black and white wood shifts. This gives rise to different patterns and carvings. Previous owners have been convinced the bow is attempting to communicate with them through the patterns and carvings, but have been unable to decipher it — if there is anything to decipher. The bow may yet have secrets.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the bow.",
+    "deed": "",
+    "effect": "The bow is Damage Step 6."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Awareness."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the forest(s) where the wood to craft the bow was harvested.",
+    "deed": "",
+    "effect": "The bow is now Damage Step 7."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner can spend 1 Strain to gain +3 ranks to Danger Sense for one test per thread attached per day.."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn how the bow came to be and for what purpose.",
+    "deed": "",
+    "effect": "When attacking a Horror or Horror construct, the carvings turn to small faces that begin vocalizing. Sometimes an eerie whistling song, a soft chant, sibilant whispers, etc. The owner gains +1 to Attack and Damage tests against Horrors and Horror constructs."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Attack and Damage tests against Horrors and Horror constructs."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must perform a ritual and carve a representation of their Name into the bow, taking 1 Blood Magic Damage as they cut themselves during the process. The new carving turns into a face and consumes the blood, though this carving never speaks. This Blood Magic Damage cannot be healed as long as the owner has a thread attached. If the Blood Magic Damage is healed, the carving disappears from the bow.",
+    "effect": "The owner begins to understand the voices; the owner gains a bonus to Knowledge tests regarding Horrors equal to the thread rank. If the owner dies without the Blood Magic Damage being healed, the carving placed by the owner speaks with the others to the next owner."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The voices speak more clearly and frequently to the owner, who automatically knows any special maneuvers possessed by, or that may be performed on, a Horror or Horror construct opponent they can see. Called Shots may be performed against Horrors and Horror constructs without penalty (the Strain cost must still be paid), and the owner gains +3 to Attack and Damage tests against Horrors and Horror constructs."
+   }
+  ],
+  "source": "C206"
+ },
+ {
+  "id": "thread-ice-blade-of-omifan",
+  "name": "Ice Blade of Omifan",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 16,
+  "tier": "Warden",
+  "description": "The Ice Blade of Omifan is a windling sword. The sword is enchanted by a water elemental imprisoned within the small diamond embedded in its hilt. Once a thread is woven to the sword, flashes and sparkles appear within the diamond. Without a thread attached, the Ice Blade has the same characteristics as a windling sword.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the sword.",
+    "deed": "",
+    "effect": "The sword holds a Standard Matrix of a rank equal to the thread rank"
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 4."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn what kind of the spirit is in the blade.",
+    "deed": "",
+    "effect": "The owner can use the Frost Bite ability as a Free action. For 1 Strain, its tip develops a cold blue sheen and gives the owner a separate Step 4/D6 Frost Die with the weapon's next Damage test."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 5."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn that the Name of the elemental spirit trapped in the blade.",
+    "deed": "",
+    "effect": "The Frost Die is D8."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 6."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must learn that the first owner was killed by a dragon.",
+    "effect": "The sword is Damage Step 7 and the Frost Die is D10."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 8 and the Frost Die is D12."
+   }
+  ],
+  "source": "C207"
+ },
+ {
+  "id": "thread-kegels-sword",
+  "name": "Kegel's Sword",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 16,
+  "tier": "Warden",
+  "description": "The dwarf Warrior, Kegel, used this sword for nearly 20 years. Kegel undertook a quest for a fire elemental, an earth elemental, a water elemental, and an air elemental to enchant the sword. It was buried with him when he died, but stolen by tomb robbers. Rumors of its subsequent appearances and disappearances still make the rounds of tavern gossip. Kegel's Sword is a short broadsword and the hilt contains a small ruby that glows when the sword's magic is activated. The blade is a dull steel-gray, with fine runes carved along it. These runes describe some of Kegel's adventures. The tip of this sword is blackened, as if by long exposure to soot and ash. With no thread woven it, the sword is a normal broadsword.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the sword.",
+    "deed": "",
+    "effect": "The sword is Damage Step 6."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Physical Defense."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the sword's creator.",
+    "deed": "",
+    "effect": "For 1 Strain as a Free action, the owner can attach firmly to the earth and gain a +3 bonus to a Knockdown test."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 7."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the Name of Kegel's beloved, to whom he pledged the sword.",
+    "deed": "",
+    "effect": "The owner may make the tip of the sword blaze into flame, acting as if it were a torch. For 1 Strain as a Free action, the owner may increase the intensity of the flame and add a Step 4/D6 Flame Die to their next Damage test."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "For 1 Strain as a Free action, the owner may take on a more fluid form. Though retaining their basic shape, they can flow around an attacker's blow and gain a +3 bonus to an Avoid Blow test."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn the Name of the four elementals with whom Kegel bargained to empower his sword.",
+    "deed": "",
+    "effect": "For 2 Strain as a Free action, the owner can call on the power of the winds to chill the blade edge to bone-freezing cold for a single attack reducing the target's Movement Rate to 0 until the end of the next turn if the attack is successful."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 8 and the owner gains +2 to Physical Defense."
+   }
+  ],
+  "source": "C208"
+ },
+ {
+  "id": "thread-kellimars-armor-of-rose-petals",
+  "name": "Kellimar's Armor of Rose Petals",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 16,
+  "tier": "Master",
+  "description": "Originally conceived as a variation on fernweave armor, Kellimar's Armor of Rose Petals was crafted for Kellimar, a Warrior adept who was one of Queen Alachia's most trusted exolashers. Kellimar sacrificed his life to save the queen from a vicious Horror attack shortly before the casting of the Ritual of Thorns. After he defeated the Horror, Kellimar's body and his armor — woven entirely of red rose petals — could not be found. The armor has never been recovered but could easily be hidden or lost somewhere within the immense, dense tangle of the Blood Wood. The rose petals which make up the armor are sustained through the magic of the armor's creation and do not require the special care which fernweave armor does. A character gains no benefit from Kellimar's Armor of Rose Petals until he attaches a thread to it.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the armor.",
+    "deed": "",
+    "effect": "The armor is Physical Armor 3 and Mystic Armor 3."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Physical Armor 4."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the location where the roses for the armor were gathered.",
+    "deed": "",
+    "effect": "The owner adds +1 to Social Defense."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Mystic Armor 4."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the circumstances of Kellimar's death.",
+    "deed": "",
+    "effect": "The owner gains +2 to Interaction tests."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner adds +2 to Mystic Defense against Horrors and Horror constructs."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn the Name of the Horror who slew Kellimar.",
+    "deed": "",
+    "effect": "The owner can use the Blood Red Rose ability as a Free action. For 1 Strain, before Initiative is determined, they may reduce the armor's Physical and/or Mystic Armor ratings to no lower than 0. For every point in Armor so reduced, the owner gains +1 to Attack and Damage tests against Horrors and Horror constructs until the end of the round."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Physical Armor 5 and Mystic Armor 5."
+   },
+   {
+    "rank": 9,
+    "keyKnowledge": "",
+    "deed": "The owner must track down and destroy the Horror who slew Kellimar. They must then bring proof of the Horror's destruction to Queen Alachia, so all of the elf court may learn that Kellimar's death has been avenged.",
+    "effect": "If an attack or effect from a Horror or Horror construct increases the owner's Current Damage above their Unconsciousness Rating, they immediately spend a Recovery test with a bonus equal to the thread rank, reducing their Current Damage by the result. This continues until the owner is out of Recovery tests, or their Current Damage is below their Unconsciousness Rating. If the owner possesses the Life Check talent, its Action Step may be used instead with a bonus equal to the thread rank. This effect is considered a talent for the purposes of Recovery tests. Additionally, the wearer gains +1 Recovery test."
+   },
+   {
+    "rank": 10,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Physical Armor 6 and Mystic Armor 6."
+   }
+  ],
+  "source": "C210"
+ },
+ {
+  "id": "thread-kolldars-gloves",
+  "name": "Kolldar's Gloves",
+  "type": "Thread Item",
+  "maxThreads": 3,
+  "mysticDefense": 14,
+  "tier": "Warden",
+  "description": "These gloves belonged to Kolldar the Thief, an ork who lived in the ancient ork kingdom of Cara Fahd. The gloves once belonged to a wealthy merchant who flaunted the gloves in public. Kolldar saw the merchant's attitude as a challenge and stole the gloves to use in his training as a Thief adept. He was also known for his talent in dealing with traps, both magical and mundane. His prowess in this area is generally attributed to his gloves, which the ork considered a lucky charm. The Thief eventually became a legendary figure before the Scourge, and many tales tell of his wondrous abilities, each tale more glorious than the last. The gloves are made of fine, light brown leather, stitched with an intricate pattern in bright blue thread. Though sized for an ork, the gloves magically adjust to fit any size hand.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the gloves.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Picking Pockets."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Lock Picking."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the person from whom Kolldar stole the gloves.",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Picking Pockets."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Lock Picking."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must learn the tale of one of Kolldar's legendary feats and tell the story to a group of no less than 100, among which 10 percent must be thieves, mundane or adept.",
+    "effect": "The gloves can help the owner talk their way out of troublesome situations. The owner gains a +1 bonus to any Charisma-based tests they use to get (or stay) out of trouble."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Danger Sense."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn the nickname Kolldar gave his gloves.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Awareness and +1 rank to Disarm Traps."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Awareness and +2 ranks to Disarm Traps."
+   }
+  ],
+  "source": "C211"
+ },
+ {
+  "id": "thread-lightning-mace",
+  "name": "Lightning Mace",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Journeyman",
+  "description": "(Warden) Lightning maces can be of as many different shapes and sizes as normal maces and, despite the name, also include flails. The head of a lightning mace is always made of metal and often shows many small burn marks. When the owner of a lightning mace activates its magic, the head(s) of the mace crackles with small bolts of lightning. With no threads attached to them, lightning maces are normal maces or flails. Some lightning maces are more powerful and are Warden tier with thread ranks seven and eight.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the mace.",
+    "deed": "",
+    "effect": "The mace is Damage Step 5."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The mace is Damage Step 6."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the mace's creator.",
+    "deed": "",
+    "effect": "For 1 Strain, the mace crackles with lightning and gains a +3 bonus to a Damage test."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "For 2 Strain, the mace produces flashes of lightning that deflect physical and magical attacks. The owner gains +1 to Physical Defense and +1 to Mystic Defense for a number of rounds equal to the thread rank."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must visit the site where the previous owner lost the weapon. The owner must make a pledge to never part with the mace, taking 1 Blood Magic Damage to seal the blood oath.",
+    "effect": "For 2 Strain, the owner may shoot a lightning bolt from the mace at a target within 20 yards. The owner makes a Spellcasting or PER + thread rank test against the target's Mystic Defense. If successful, the owner makes a WIL + thread rank test as a Damage test, Physical Armor protects. Each additional success causes the lightning to jump to another target using the original test result against the new target's Mystic Defense. The lightning will not jump from the secondary target."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The lightning increases in intensity and the"
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "effect now gives a +6 bonus to a Damage test."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The enchantment of lightning maces is always completed during a severe storm. The owner must learn about the storm during which the mace was completed.",
+    "deed": "",
+    "effect": "The mace is now Damage Step 7 and the lightning further increases in intensity, the"
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "effect gives a +9 bonus to a Damage test."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The mace is Damage Step 8 and the flashes of lightning increase in intensity. The"
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "effect gives +2 to Physical Defense and +2 to Mystic Defense."
+   }
+  ],
+  "source": "C212"
+ },
+ {
+  "id": "thread-little-trolls-helm",
+  "name": "Little Troll's Helm",
+  "type": "Thread Item",
+  "maxThreads": 1,
+  "mysticDefense": 14,
+  "tier": "Warden",
+  "description": "Little Troll's Helm is made of iron plates sewn to a leather skullcap. The leather will magically resize to any character once a thread is attached. Two plates have large iron \"troll horns\" on them, and the helm also sports a chin guard which has two large tusks. This helm was originally worn by an ork (\"the little troll\") who joined a trollmoot and became renowned among trolls for his ferocity.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the helm.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Battle Shout."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +1 bonus to close combat Damage tests."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the ork who first wore this helm.",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Battle Shout."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "The owner must learn the Name of the trollmoot to which the ork belonged.",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to close combat Damage tests."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the story of the battle in which the ork was asked to join the trollmoot.",
+    "deed": "",
+    "effect": "Using the Aggressive Attack combat option does not cause the owner Strain."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The Aggressive Attack combat option now grants +4 to close combat Attack and Damage tests."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must become a member of a trollmoot.",
+    "effect": "The owner gains +3 ranks to Battle Shout and +3 to close combat Damage tests."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +4 ranks to Battle Shout and +4 to close combat Damage tests."
+   }
+  ],
+  "source": "C214"
+ },
+ {
+  "id": "thread-lorms-axe",
+  "name": "Lorm's Axe",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Journeyman",
+  "description": "Lorm's Axe is a large battle-axe and belonged to Lorm, a fledgling troll hero who died in Kaer Jalendale. The handle is made of light-colored oak. The blade has large black stains along both edges. With no threads woven to it, the axe has the same characteristics as a normal battle-axe, but is extremely heavy, weighing 15 pounds.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the axe.",
+    "deed": "",
+    "effect": "The axe is Damage Step 8"
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "The owner must learn the Name of the creator of the axe.",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Defense."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the trollmoot to which Lorm belonged.",
+    "deed": "",
+    "effect": "The axe is Damage Step 9."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Mystic Defense."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "Lorm's Axe is destined to blood Horrors and their constructs. The owner must inscribe their Name on the haft of the axe. The owner then hunts down a Horror or a Horror construct, invokes Lorm's Name, and strikes their opponent in close combat.",
+    "effect": "The owner gains +2 to Damage tests with the axe against Horrors, Horror constructs, and undead."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The axe is Damage Step 10."
+   }
+  ],
+  "source": "C215"
+ },
+ {
+  "id": "thread-neverburn",
+  "name": "Neverburn",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Journeyman",
+  "description": "The magical torch, Neverburn, was created by Gathrad, a troll Illusionist who was seriously wounded by ghouls early in his career. He claimed that without the torch of a fallen companion, the entire group would have perished. Consequently, he carried the lucky torch throughout his adventures and it became strongly associated with his legend. Due to his early, near-fatal encounter with ghouls, Gathrad was apprehensive of any poisonous or disease-carrying creature, to the point of paranoia in some instances. Ghouls remained a constant source of anxiety for the Illusionist. A Troubadour companion penned a song about his friend that caused some confusion among more literal-minded folk, leading to Gathrad frequently noting to his consternation, \"Tales of my demise have been greatly exaggerated.\" Without a thread woven to it, Neverburn looks like a normal torch.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the torch.",
+    "deed": "",
+    "effect": "The torch creates a flame the owner can control at will in the following ways as a Simple action: increasing or decreasing the illumination cast, from none to a campfire, and increasing or decreasing the heat shed, from none to a torch. These two functions are independent - it can create light with no heat, or heat with no light. The latter combination is popular with groups of Namegivers who possess Heat Sight."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains Heat Sight, or Low Light Vision if the owner already possess Heat Sight, and greater control over the flame in the following ways: the color can be changed and the light can be increased to that produced by a large light quartz."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name and Discipline of the torch's first owner.",
+    "deed": "",
+    "effect": "For 1 Strain, the owner gains a +2 bonus to tests to resist disease or poison, and greater control over the flame in the following ways: the flame can be changed into complex color combinations and have its movement controlled, though it must still behave generally like a flame."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "For 1 Strain, the torch turns blisteringly cold and the owner gains +3 ranks to Cold Purify, and greater control over the flame in the following ways: the shape and movement of the flame can be controlled. However, whatever form it takes is clearly made of flame and may not be in multiple pieces."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn about the origins of the torch and its importance to the first owner.",
+    "deed": "",
+    "effect": "For 1 Strain each, the owner may give any target within the illumination of the torch a +2 bonus to tests to resist disease and poison. This may affect up to thread rank targets per round. The owner also gains greater control over the flame in the following ways: the flame can be split into multiple fragments that can float no more than 4 yards from the torch. These fragments produce roughly the same amount of light as the torch is currently producing, but cannot produce heat."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The bonus to resist disease and poison is +4, and the owner gains greater control over the flame in the following way: the up to thread rank flame fragments can float up to 20 yards from the torch."
+   }
+  ],
+  "source": "C216"
+ },
+ {
+  "id": "thread-nightscar",
+  "name": "Nightscar",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 18,
+  "tier": "Master",
+  "description": "A Nethermancer Named Noir Darkwind created Nightscar during the Scourge as a weapon against Horrors. Darkwind imprisoned an ally spirit Named Gloom within the blade to give the owner additional powers to call upon and to give the sword its own intelligence and experience. Gloom can telepathically communicate with anyone who has woven a Rank 3 or higher thread to the sword, but the spirit has come to resent its imprisonment after a few hundred years and wants only to be free from Nightscar. Unfortunately, Gloom's freedom would mean the destruction of the sword, and, so far, no owner has been willing to destroy Nightscar to release an ally spirit that might very well be insane after centuries of imprisonment. Nightscar is a magical sword with a blade carved from black crystal, set in a silver hilt and pommel. The hilt and pommel are blackened with age. The flat sides of the blade are etched with magical runes, which are also filled with silver, and a rounded black crystal of the same material as the blade is set in the pommel. With no threads attached, Nightscar has the same characteristics as a normal broadsword.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the sword.",
+    "deed": "",
+    "effect": "The sword has a Standard Matrix of rank equal to the thread rank."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 6."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the spirit trapped in the sword.",
+    "deed": "",
+    "effect": "The owner can communicate with Gloom telepathically while touching the sword. The owner can use the Eternal Darkness ability as a Standard action. For 2 strain, the owner creates darkness equivalent to the Ethereal Darkness spell without the need to weave any threads. The owner makes a Spellcasting or PER + thread rank test. The owner is considered to be a Nethermancer for this ability and is unaffected by Ethereal Darkness spells cast by themselves or others."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 7."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the history of Nightscar and the Name of the Nethermancer who created it.",
+    "deed": "",
+    "effect": "The owner gains the Chill Blade special maneuver. Chill Blade (Owner, Nightscar): The owner can spend an additional success on an Attack test and 2 Strain to make the sword freezing cold and inflict that same numbing cold on anyone struck by it, reducing their Movement Rate is reduced to 0 until the end of the next round."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 8"
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must win a Contest of Wills against the spirit to establish dominance.",
+    "effect": "The owner can call on the spirit's various powers. Gloom is a Strength Rating 9 ally spirit with the following powers: Aid Summoner, Astral Sight, Awareness, Curse, Danger Sense, and Karma. Any time the owner uses one of Gloom's powers, the owner must pay the standard Strain cost for the power. Any time the owner tries to call on Gloom's abilities, the spirit initiates a Contest of Wills. Only if the owner succeeds in winning the contest can they can use the power."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 10"
+   },
+   {
+    "rank": 9,
+    "keyKnowledge": "",
+    "deed": "The owner must Wound a Horror in combat with Nightscar.",
+    "effect": "The Standard Matrix is now an Enhanced Matrix."
+   },
+   {
+    "rank": 10,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 12."
+   }
+  ],
+  "source": "C217"
+ },
+ {
+  "id": "thread-pathfinder",
+  "name": "Pathfinder",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Warden",
+  "description": "Pathfinder was made by the dwarf Scout, Flannon Farseer, who wandered the wilds of Barsaive not long after the Kingdom of Throal opened its gates to the outside world. Farseer explored and re-discovered much of northern Barsaive and recorded his journeys by carving them on his trusty walking stick. Over time, the staff he Named Pathfinder became an important part of Flannon Farseer's legend and gained some aspects of the Scout's magic and knowledge. An aging Farseer eventually returned to Throal to spend his final few years at home - but without his magical staff. When asked what had become of it, he claimed he had given it to a young Scout on the road because Pathfinder still had many trails to blaze. Ever since that time, Pathfinder has ended up in the hands of different travelers and adventurers in Barsaive. Sometimes the staff is passed on willingly; other times, it simply seems to turn up wherever the greatest opportunity to travel far and wide exists. Many Barsaivians have speculated a kind of intelligence guides the staff and it has powers far beyond those known to its owners. So far, any such powers remain just another aspect of the legend. Pathfinder is a walking staff made of dark wood, with an elaborate map of northern Barsaive delicately carved in a spiral around it. Thin strands of orichalcum wire are wrapped around the staff, serving as the map's winding roads and paths. Pathfinder is about five feet long, which makes it a bit short for most obsidimen or trolls but well-suited for an elf, human, ork, t'skrang or dwarf. With no threads attached, it is a normal quarterstaff.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the staff.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Wilderness Survival."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Tracking."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn about Flannon Farseer, the first bearer of Pathfinder, and all of his journeys across Barsaive.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Navigation."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Awareness."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must travel the path followed by Flannon Farseer on his first exploration of Barsaive after the Scourge. This journey takes about two months on foot and takes the owner through the northern reaches of Barsaive, including the Scol Mountains, Lake Vors, Scytha Mountains, Blood Wood, and Caucavic Mountains.",
+    "effect": "The owner gains +2 ranks to Tracking."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Awareness."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must bring Pathfinder to a place where it has never been before and carve a sign into the staff to symbolize the journey. This Deed is more difficult than it may sound—Pathfinder has traveled throughout most of Barsaive, so there are not many new places left for it. The gamemaster should feel free to drop hints about appropriate places to which the owner might travel.",
+    "effect": "By taking 3 Strain and rolling Pathfinder over dirt, sand, or soft clay, the owner can create a map of Barsaive showing their current location. This map can then be copied or used for navigation. Pathfinder cannot provide information on any place to which it has not been, so certain areas of the map (at the gamemaster's discretion) may still be blank or sketchy. Also, the map is not highly detailed; the gamemaster determines exactly how much detail Pathfinder can impress in the dirt or sand."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +3 ranks to Awareness and +3 ranks to Tracking."
+   }
+  ],
+  "source": "C219"
+ },
+ {
+  "id": "thread-rag-of-victory",
+  "name": "Rag of Victory!",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 12,
+  "tier": "Journeyman",
+  "description": "Rag of Victory is a red cloth with a paisley design which was likely very nice once upon a time. It has since seen better days. The pattern has faded and the rag is damaged, burnt, stained, and smells slightly of smoke and spices. The color, however, is still as brilliant as ever. Except there are parts where the colors have faded, but those are easily concealed. It is worn by its owners as either a bandanna or cravat, depending on their preference. It was originally a gift given to a Theran admiral. However, it was stolen by a notorious pirate, Jynis Y'mns, during a daring caper that saw her impersonating the admiral, commandeering a kila briefly, drinking wine the admiral had been saving for a special occasion, and stealing the wrong impounded cargo. The cat and mouse games between the two became deeds of legend over time, transforming from hated adversaries to respected opponents in a complicated competition. Both were last seen locked in a duel together, laughing, as the airship plummeted from the sky. All witnesses agreed they had never been happier. The nature of their relationship has become the source of some speculation since either they met their end during the ensuing wreck or it was her last caper to cover their escape and retirement together.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the cloth.",
+    "deed": "",
+    "effect": "The owner gains +1 to Social Defense."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Taunt."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the first owner of the cloth.",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Defense."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Taunt."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the origins of the cloth.",
+    "deed": "",
+    "effect": "For 1 Strain, the owner gains +3 ranks to Engaging Banter for one test per encounter."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to Interaction tests."
+   }
+  ],
+  "source": "C220"
+ },
+ {
+  "id": "thread-rain-club",
+  "name": "Rain Club",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 12,
+  "tier": "Novice",
+  "description": "Maximum Threads: 2 Mystic Defense: 12 Legend Point Cost: Journeyman Rain clubs are made in Barsaive's Servos and Liaj Jungles and the distant land of Araucania. The clubs are made of light, durable wood, usually 2 to 3 inches thick, and float on water. With no threads attached, they are standard clubs.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the club.",
+    "deed": "",
+    "effect": "The club is Damage Step 4 and drips water when touched by fire, so it cannot burn."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The club is Damage Step 5."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the club's creator.",
+    "deed": "",
+    "effect": "When the owner grips the club's handle, it dries out so it will not slip from the owner's grip. The club can no longer be disarmed from the owner if the owner does not wish it."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Wood Skin."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn where the wood to craft the club was harvested.",
+    "deed": "",
+    "effect": "If the club causes a knockdown, the owner may spend 1 Strain to gain +3 ranks to Waterfall Slam (Player's Guide, p. 178)."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The concussive force of the club is so great, anyone Knocked Down by the club is Harried until the end of their next turn and may only stand as a Standard action."
+   }
+  ],
+  "source": "C221"
+ },
+ {
+  "id": "thread-reaper-blade",
+  "name": "Reaper Blade",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 12,
+  "tier": "Journeyman",
+  "description": "This glaive has a jagged, oversized blade, notched and pitted from constant use. There is a cleft on the blade, running from the bottom corner up to near the point and the surface often has a sheen, which causes it to look wet. Bound to the glaive is a spirit of blood and violence who, unlike many bound spirits, is more than happy with her home — so long as she gets plenty of what she wants. Without a thread attached, it has the same characteristics as a pole axe.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the glaive.",
+    "deed": "",
+    "effect": "The weapon is now Damage Step 9."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Attack tests with the weapon."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of creator of the glaive and the Name of the spirit bound to the weapon.",
+    "deed": "",
+    "effect": "For 1 Strain, the glaive reveals its true form and the blade opens along the cleft, turning into an enormous scythe. The spirit can be seen along the blade, particularly as she drinks hungrily from her victims. While in this configuration, the Wound Threshold of anyone struck by the scythe is reduced by 2 for the attack. After combat, the weapon automatically returns to the form of a glaive."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The weapon is now Damage Step 10."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must contact the spirit bound to the weapon and either defeat her in a Contest of Wills, or come to an accord with her.",
+    "effect": "If the owner came to an equitable accord with the spirit, using the Aggressive Attack combat option does not cause them Strain. If the owner defeated her in a Contest of Wills, the owner gains a Karma point each time they cause a Wound with the glaive. They cannot exceed their normal Karma Maximum and these Karma points disappear when combat is over."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "If the owner came to an equitable accord with the spirit, the Aggressive Attack combat option now grants +4 to Attack and Damage tests with the weapon. If the owner defeated her in a Contest of Wills, the glaive is now Damage Step 11."
+   }
+  ],
+  "source": "C222"
+ },
+ {
+  "id": "thread-sock-of-granak",
+  "name": "Sock of Granak",
+  "type": "Thread Item",
+  "maxThreads": 1,
+  "mysticDefense": 14,
+  "tier": "Warden",
+  "description": "The Sock of Granak is a thick woolen stocking dyed deep green. Legend states the sock was worn by the great troll Sky Raider Granak, who managed to defeat a Horror in single combat, despite being caught in the middle of the night with no armor or weapon. Granak always planned to spend his adventuring spoils by commissioning an airship. The sock was stained green by the ichor which oozed from the Horror Granak fought. When a thread is attached, the stocking automatically resizes itself to fit the owner.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the sock.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Unarmed Combat."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "The owner must learn the Name of the Horror Granak defeated.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Swift Kick"
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the exact oath Granak bellowed when engaging in battle.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Battle Shout."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Unarmed Combat."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the intended Name of the nevercompleted vessel.",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to Swift Kick tests as long as they fight with only the sock covering the limb they use to attack with Swift Kick."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "For 1 Strain, the owner gains +3 ranks to Great Leap."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must defeat a powerful opponent in combat without using weapons or armor.",
+    "effect": "The owner gains a +6 bonus to the Knockdown test difficulty of any caused by a kick with the sock."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Battle Shout and +2 ranks to Swift Kick."
+   }
+  ],
+  "source": "C223"
+ },
+ {
+  "id": "thread-soulsafe",
+  "name": "Soulsafe",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Journeyman",
+  "description": "The origins of the windling-sized medallion Named Soulsafe are unknown, though the protection it gives its owner against spells is well documented. The earliest mention of Soulsafe appears in legends from the troll kingdom of Ustrect, where Gresham Thunderstrike, a minor ruler, claimed it as a prize from a band of windlings. After having the medallion redesigned to fit his huge frame and, emboldened by the windlings' claims it would make him immune to magic, he was promptly fried to a crisp by the next magician he met. The medallion is now part of a troll-sized pendant; the fine chain that once graced it has long since disappeared.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the medallion.",
+    "deed": "The owner must return the medallion to its original state by removing it from the troll-sized backing plate and stringing it on a chain crafted by windlings (though the chain need not be sized for a windling).",
+    "effect": "The owner gains +1 to Mystic Defense."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Armor."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the windling who crafted the medallion.",
+    "deed": "",
+    "effect": "The owner gains +1 to Social Defense."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Mystic Defense"
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "For 4 Strain, the owner gains +4 to Mystic Defense for a number of rounds equal to the thread rank. During this time, any attack made against the owner by a Horror or Horror construct, or any Horror power or spell that mimics a Horror power, requires 1 additional success to affect the owner."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Mystic Armor"
+   }
+  ],
+  "source": "C225"
+ },
+ {
+  "id": "thread-spell-cutter",
+  "name": "Spell Cutter",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 16,
+  "tier": "Warden",
+  "description": "This Scythan axe is brilliant and shining — it has clearly been well taken care of throughout its life. The image of a brithan rampant is etched onto one side of the blade, while the symbol of the old dwarf kingdom of Scytha is etched on the opposite side. Warm and well-polished oak forms the haft and fits the owner's hand perfectly. It was forged by Dag Clangellan, a dwarf Weaponsmith of Scytha from long before the Scourge, as his personal weapon. His legend is not well known and generally he chose to live a quiet life with his family, tending the village's forge and seeing to the training of future adepts. He was well respected and dealt with many small threats to his home. He fell protecting his home from an amoral Wizard, Benicis, and her allies, who were searching for some bit of arcane lore. While Spell Cutter may have been born from this act, its destiny and true legend lay with Agus, the recently initiated son of Dag. Agus tended the coals of his revenge and his mistrust of magicians became legendary. This didn't stop him from forming deep bonds with the spellcasters in his adventuring group, but the Warrior never forgot who took his beloved father from his family. Despite his crusade against evil magicians, there are conflicting stories regarding the resolution to his quest for vengeance.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the axe.",
+    "deed": "",
+    "effect": "The axe is Damage Step 6."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The axe is Damage Step 7."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of who created the axe and their fate.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Astral Sight."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The axe is Damage Step 8."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the Name of the second owner and their relationship with the axe's creator.",
+    "deed": "",
+    "effect": "The owner can use the Cut Enchantment ability as a Standard action. For 3 Strain, the owner may make a PER + thread rank test against the Dispel Difficulty of a spell currently affecting one of their allies. If successful, the spell is dispelled. This ability may be used once per round."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The axe is Damage Step 9."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "The owner must learn the fate of the second owner.",
+    "deed": "",
+    "effect": "The owner gains the Dispelling Strike special maneuver. Dispelling Strike (Owner, Spell Cutter): The owner may spend an additional success on an Attack test and to make a Dispel Magic test against one spell affecting the target. Use the Attack test result as for the Dispel Magic result. This special maneuver may be used once per round."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The axe is Damage Step 10 and if the owner successfully uses Cut Enchantment or Dispelling Strike on a target, they may cause the released magic to rebound against the target. If so, the target is Harried until the end of the next round."
+   }
+  ],
+  "source": "C226"
+ },
+ {
+  "id": "thread-spider-slip",
+  "name": "Spider Slip",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Warden",
+  "description": "With no threads attached, this cloak appears to be a fist-sized wad of spider webs. Once a thread is attached, it writhes and unwinds into a multilayered film of spider silk that can be worn underneath a cloak, or as a cloak in its own right. However, it will not function appropriately if fully restrained, such as underneath a robe. If worn under a cloak, it will adhere to the article and act as an inner lining. The fine silk is maintained by tiny spiders who hide within the silk. The cloak was created by Saedrax, a Nethermancer fascinated by jehuthra. It should go without saying this fascination was unhealthy. Saedrax conducted many experiments on this strange breed of communal spiders and spider spirits. Spider Slip was a useful, but shockingly banal outcome to this experimentation. It was stolen from Saedrax by Feytha, an ork Thief, who managed to make peace with the strange spiders living within. She found it strange Saedrax never made any attempt to reclaim the cloak, and how helpful the spiders became over time.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the cloak.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Climbing"
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Stealthy Stride"
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner learn the Name of who created the cloak.",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Climbing"
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Movement Rate"
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the origins of the communal spiders living in the cloak.",
+    "deed": "",
+    "effect": "For 1 Strain, the owner can use the Spider Climb ability to cling to any surface they can climb, as long as at least one hand and one foot are touching it, for one hour. This effect only activates with a successful Climbing test against the appropriate Difficulty, but does mean the owner can make what would otherwise be impossible tests, such as hanging from a ceiling (this requires an additional success). The owner may use one-handed weapons without fear of falling. If the owner gains a similar effect through a different ability, they double their climbing movement instead."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Damage tests against Blindsided or Surprised opponents."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must contact and broker a deal with the spiders residing in the cloak to continue their work. Since the magic of the cloak sustains them, their desires tend to be utterly peculiar, and at times, sinister.",
+    "effect": "The owner gains +2 ranks to Stealthy Stride and +4 to Movement Rate."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner can use the Spider Climb ability with only one point of contact from a hand or foot, this means the owner may fight freely with any weapon, and gains +4 to Damage tests against Blindsided or Surprised opponents."
+   }
+  ],
+  "source": "C227"
+ },
+ {
+  "id": "thread-staff-of-vylir",
+  "name": "Staff of Vylir",
+  "type": "Thread Item",
+  "maxThreads": 1,
+  "mysticDefense": 16,
+  "tier": "Warden",
+  "description": "The Staff of Vylir is actually a nondescript brown leather glove fashioned by the legendary t'skrang Elementalist Vylir of House V'strimon. Vylir had a famous academic rivalry with a fellow member of the College of the Vine. Concerned others might try to steal her fabulously bejeweled staff, Vylir transferred the staff's enchantment into the glove she wore on the hand she used to hold the staff. The Shivalahala V'strimon helped Vylir create her staff.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the glove.",
+    "deed": "",
+    "effect": "The glove holds a Standard Matrix of rank equal to the thread rank. Once per day, for 1 Strain, the owner may form a 6 foot long, gilded, jewelencrusted staff from any piece of wood at least 1 inch thick and 8 inches long. In addition to the jewels, which cannot be removed, the staff has several small indentations in its surface. The staff reverts to its previous form if it remains out of contact with the glove after a number of minutes equal to the thread rank woven. The staff is used like a normal quarterstaff."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Spellcasting."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The bearer must learn the Name of Vylir's rival.",
+    "deed": "",
+    "effect": "The owner may use the Detect True Element spirit power. Using this power requires the owner to place one kernel of the True element to be detected into one of the indentations on the staff's surface. Each kernel so placed enables the owner to use the Detect True Element power for one day. The kernels are consumed at the end of the power's duration. The power's range is a number of miles equal to the Thread Rank woven."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Spellcasting."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "A message is hidden in the pattern of the gems covering the staff. The owner must decipher this message.",
+    "deed": "",
+    "effect": "The glove's owner may place a True element kernel in the staff and throw it as a spear. The staff acts like the Elemental Spear spell of the same type as the kernel placed in the staff. The owner makes a Spellcasting or PER + thread rank test against the target's Mystic Defense. If successful, the effects of the spell are assessed as normal. Regardless of the result, the staff reforms in the owner's hand."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Willforce."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must persuade the current Shivalahala to re-consecrate the treasure.",
+    "effect": "The spell matrix is now an Enhanced Matrix."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "For 1 Strain, the owner gains a +3 bonus on any test to summon, control, or negotiate with an elemental spirit for one test per encounter . TALISMANS OF DIANUUS The Talismans of Dianuus are three magical items, which belonged to the legendary elf Elementalist Dianuus. Dianuus and his talismans helped a kaer survive the ravages of the Scourge, and the three magical items became part of the kaer's legacy. All three thread items—an amulet, an orichalcum-laced dagger, and a robe—contain powerful elemental magic. A warder of Wyrm Wood, Dianuus was one of the many elves who publicly (though reluctantly) disagreed with Queen Alachia's dangerous strategy for surviving the Scourge. Dianuus was sent into exile for disobedience to his queen, never to see his woodland home again. On his travels away from Wyrm Wood, Dianuus came across Daralon, a small settlement in the Caucavic Mountains, and chose to stay there. In the dark years before the Scourge struck, Dianuus used his Elementalist magic to aid the people of Daralon in building the kaer that sheltered them through the long night. He built a tower overlooking the settlement, and there he worked until the threat of the Horrors became too great; then Dianuus retreated with his adopted people into the kaer and sealed it behind them. About a century and a half before the Scourge ended, an outbreak of plague in the kaer nearly doomed all of its inhabitants. Dianuus, still alive but stricken with the disease, magically caused a rockslide, which buried the access tunnel to the most plague-ridden portion of the kaer. This extreme measure—Dianuus's final sacrifice for the people he had come to love—halted spread of the plague and saved the rest of the kaer, though it cost Daralon's survivors the accumulated wisdom of Dianuus and several other adepts who were lost in the tragedy. After the kaer was re-opened, explorers dug through the collapsed sections to find the legendary Elementalist and his lost treasures. The explorers found the items, only to lose them to a blood warder who had likewise been researching the legend of Dianuus. The items were in turn taken from the blood warder by an unknown third party who left the blood elf dead on the streets of Haven. Dianuus's talismans remain missing, but most people believe they will someday resurface. Amulet of Dianuus Maximum Threads: 2 Mystic Defense: 14 Tier: Warden Amulet of Dianuus is made of gold, copper and orichalcum, set with a piece of green jade carved in a finely detailed leaf shape. The amulet is about the size of a human's palm and hangs from a flat chain of orichalcum and gold links."
+   },
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the amulet.",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Defense."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Armor."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the history of Dianuus the MasterBuilder and the Name of the kaer he aided.",
+    "deed": "",
+    "effect": "The amulet holds a Standard Matrix of a rank equal to the thread rank woven."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Mystic Defense."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn how Dianuus created the amulet with the aid of various elemental spirits and must learn the Names of those spirits.",
+    "deed": "",
+    "effect": "The owner gains +2 to Mystic Armor."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +3 to Mystic Armor."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must forge a pact, sealed with a blood oath, with one spirit of each element, to carry out a task given by the spirit.",
+    "effect": "For 3 Strain, the owner can summon a Strength Rating 5 elemental spirit from each element once per year to perform a single service. This summoning does not require a Summon test or a Contest of Wills. The elemental spirit will appear the round after it is summoned and carry out the owner's request to the best of its ability. If the elemental is destroyed in the performance of the service, the owner permanently loses the ability to call upon that type of elemental spirit using the amulet."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The Standard Matrix is now an Enhanced Matrix. Dagger of Dianuus Maximum Threads: 2 Mystic Defense: 12 Tier: Journeyman The Dagger of Dianuus is a double-edged blade made with an orichalcum alloy that gives it a lustrous golden tint. Both sides of the blade are engraved with the Sperethiel words, \"In Wisdom, Strength.\" The dark wooden handle is inlaid with gold filigree and worked to a fine polish. Without a thread attached, the dagger is a normal dagger."
+   },
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the weapon.",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Spellcasting."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Willforce."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the tale of how Dianuus averted the plague by using his dagger as part of a spell to seal off a portion of Kaer Daralon.",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Spellcasting."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Willforce."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must overcome a spirit in single combat, using only the dagger and their own abilities.",
+    "effect": "The owner gains a +2 bonus to Effect tests against spirits."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to Effect tests against Horrors and Horror constructs. Robe of Dianuus Maximum Threads: 2 Mystic Defense: 14 Tier: Journeyman The Robe of Dianuus is just the right size for a human or an elf and is made of a dark green silken fabric decorated with embroidered leaves, vines, and flowers so lifelike they seem to have grown across the surface of the garment. Close inspection reveals the small stitches of the leaves and vines form tiny blocks of graceful, poetic Sperethiel. The fabric is resistant to tears and appears to shed dirt in a manner similar to an everclean cloak. The following Elementalist spells are woven on the surface of the robe: Earth Staff, Elemental Spear (Earth), Elemental Spear (Wood), Grove Renewal, Nutritious Earth, Plant Feast, Shelter, Thrive, and Uneven Ground. A successful Patterncraft test enables an Elementalist to learn these spells by studying the embroidered patterns."
+   },
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the robe.",
+    "deed": "",
+    "effect": "The robe has a Standard Matrix of rank equal to the thread rank."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +1 bonus to Thread Weaving tests."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn at least one spell embroidered on the robe. They must also learn of Dianuus's history and how he came to Kaer Daralon from the elven court.",
+    "deed": "",
+    "effect": "The owner gains +1 to Physical Armor"
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to Thread Weaving tests."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must create a new Elementalism spell that somehow affects or uses the elements of either earth or wood , and must then embroider it on the robe.",
+    "effect": "The Standard Matrix is now an Enhanced Matrix, but may only contain spells with the Earth or Wood keyword."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to Summon tests for summoning earth and wood elemental spirits."
+   }
+  ],
+  "source": "C229"
+ },
+ {
+  "id": "thread-thorn-sword",
+  "name": "Thorn Sword",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 12,
+  "tier": "Journeyman",
+  "description": "These swords are crafted of wood woven with True Earth, True Water, and True Wood. They are incredibly light and flexible magical weapons, used primarily by Queen Alachia's exolashers and blood warders. In rare instances, however, the queen has awarded thorn swords to particularly favored heroes from outside the Blood Wood. Each thorn sword possesses a basket hilt woven of living thorn vines which flower with miniature rose blossoms throughout the year. Without a thread attached, these swords are normal broadswords.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the sword.",
+    "deed": "",
+    "effect": "The sword is Damage Step 6."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Riposte."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the rose bush's location that yielded the vine used to fashion the basket hilt of the sword.",
+    "deed": "",
+    "effect": "The sword is Damage Step 7."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 ranks to Riposte."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must take a cutting from the vine which forms the basket hilt of the sword and plant it in the gardens at Queen Alachia's palace. Once it is planted, the owner must Name it and take 2 points of Blood Magic Damage, which cannot be healed for a month. The rose cutting blooms immediately and produces a single flower.",
+    "effect": "The sword causes Bleeding Wounds. When the owner Wounds a target with the sword, the target suffers 2 points of damage per round until they make a Recovery Test or has their Wound bound or treated (e.g. Cold Purify or Physician). The effects of Bleeding Wounds are cumulative."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains the Laceration special maneuver. Laceration (Owner, Thorn Sword): The owner can spend additional successes on an Attack test at a cost of 1 Strain per success. Each success reduces the target's Wound Threshold by 3 until the end of the next round."
+   }
+  ],
+  "source": "C234"
+ },
+ {
+  "id": "thread-thorn-wand",
+  "name": "Thorn Wand",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Journeyman",
+  "description": "These wands, typically 12 to 18 inches in length, are crafted in a variety of styles, though all are made from wood infused with True Air and True Wood. The handle is ornately carved to provide grip, and the rest of the length is wrapped in brambles. Initially, the thorns are small, but as the thread rank increases, so does the length of the thorns. Each wand has a unique core, made from materials designed to enhance the wand's ability to conduct magical energies.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the wand.",
+    "deed": "",
+    "effect": "The wand holds a Standard Matrix of rank equal to the thread rank."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Spellcasting."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn where the wood and brambles used to create the wand were gathered.",
+    "deed": "",
+    "effect": "The owner gains +1 to Thread Weaving tests."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 rank to Willforce."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the identity and composition of the materials used to create the core of the wand.",
+    "deed": "",
+    "effect": "The owner gains the Thorn Fetters special maneuver. Thorn Fetters (Owner, Thorn Wand): The owner can spend an additional success on a Spellcasting test and 2 Strain per target, to cause mystic brambles to spring from the ground and bind all affected targets. The targets are Harried until the end of the next round. If the spell has the Wood keyword, the duration is thread rank rounds."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains the Cruel Thorns special maneuver; Cruel Thorns (Owner, Thorn Fetters): The owner can spend additional successes on a Spellcasting test to reduce their opponent's Wound Threshold by 1 for each success for the duration of Thorn Fetters."
+   }
+  ],
+  "source": "C235"
+ },
+ {
+  "id": "thread-three-axe",
+  "name": "Three-Axe",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 14,
+  "tier": "Journeyman",
+  "description": "The three-axe is a fearsome, triple-bladed weapon. They are clumsy to use in combat: until the owner weaves a thread to the weapon, the owner is considered Harried while using the axe. Otherwise, with no threads attached to them, three-axes have characteristics of normal battle-axes.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the axe.",
+    "deed": "",
+    "effect": "The axe is Damage Step 8."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The axe is Damage Step 9."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name of the axe's creator.",
+    "deed": "",
+    "effect": "For 1 Strain, the owner may focus the energy of all three blades into just a single blade. Two of the blades become incorporeal, glowing a faint blue. When the owner next strikes an opponent, they gain a +3 bonus to his Damage test; the axe then returns to its normal shape."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The axe is Damage Step 10."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must Wound an equal or superior opponent while using the focusing ability of the axe",
+    "effect": "When focusing the energy of the blades, the bonus to the Damage test is now +6."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 Recovery Test."
+   }
+  ],
+  "source": "C236"
+ },
+ {
+  "id": "thread-tome-of-memory",
+  "name": "Tome of Memory",
+  "type": "Thread Item",
+  "maxThreads": 3,
+  "mysticDefense": 14,
+  "tier": "Journeyman",
+  "description": "The Tome of Memory was created by the Theran Nethermancer, Ulan Ya, before the Scourge. Unsure of what to expect from the Scourge and afraid of losing or forgetting his skills, he created this tome to \"help him maintain the faculities to manipulate the facets of magic.\" The Tome of Memory is a small book, only four inches by six inches by two inches thick. The covers of the book are a flat black, and the edges of the pages are blood red. The tome looks very old and worn, as if it would fall apart if not handled properly. Each page of the Tome of Memory contains a pictograph, drawing, maze, or other visual puzzle. To \"read\" this tome and decipher the puzzles, the owner makes a Patterncraft test against the tome's Mystic Defense; this counts as their allotted attempt to learn a spell for the day. Each success allows the owner to understand a quarter of the puzzles . The owner can repeatedly attempt to understand the puzzles until they solve all of them, but is required to sacrifice Recovery Tests if using Patterncraft more than once per day in this fashion.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the book.",
+    "deed": "",
+    "effect": "The owner gains a +1 bonus to tests when using the tome to research lost knowledge or legends."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +1 bonus to Patterncraft and Read and Write Language tests for every quarter of the tome's puzzles understood. This bonus lasts for a number of days equal to the thread rank, after which the puzzles must be studied again."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn how it was that the Tome of Memory left Thera and ended up in Barsaive.",
+    "deed": "",
+    "effect": "The owner gains +1 to Mystic Defense."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +2 to Mystic Defense."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "",
+    "deed": "The owner must create a new puzzle and draw it on a blank page in the tome. For the puzzle to remain in the book and complete this Deed, the owner must get at least 4 successes on a Patterncraft test made against the tome's Mystic Defense.",
+    "effect": "The owner now gains a +2 bonus to Patterncraft and Read and Write Language tests for every quarter of the tome's puzzles understood."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The tome now contains an Enhanced Matrix of rank equal to the thread rank, which may only contain Nethermancy spells that do not cause damage."
+   }
+  ],
+  "source": "C237"
+ },
+ {
+  "id": "thread-truefang",
+  "name": "Truefang",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 18,
+  "tier": "Master",
+  "description": "Truefang was forged by the elf Weaponsmith, Lyranden of Landis, for the ork Swordmaster, Morag Tarn, after Morag saved Lyranden's life. The Weaponsmith had the bad fortune to insult Agimore, known as the Mad Magician, and was suffering from the effects of a powerful curse Agimore had laid upon him. Morag Tarn sought out Agimore's hidden tower in the Lost Woods of Landis, where he fought and overcame the Wizard and ended the curse. In gratitude, Lyranden created for Morag the finest blade of his career. Morag wielded Truefang for the rest of his life. He eventually passed the blade on to his son, Kilas, who spent most of his days working to keep his discipline alive down in the darkness of the kaer in which he lived. Kilas established a school of swordsmanship in the kaer, and for the next four centuries, Truefang was passed from generation to generation of the Tarn family. About fifty years ago, Grella Tarn, the most recent inheritor of the blade, led a party of explorers out from her kaer to see if the Scourge had truly ended. They never returned and the kaer stayed sealed for another ten years before finally opening its gates. The fate of Grella Tarn's expedition and the magical blade Truefang remains unknown. Truefang is a fine sword with a single edge and a chisel point. Around the hilt is an elaborate basket-guard of gold, similar to the style of many elf and t'skrang swords. The hilt itself is wrapped in strips of soft dark leather, topped with a gold pommel in the shape of a dragon's head. An arrow pointing toward the blade's tip is engraved in the blade near the hand guard. The arrow is bisected by a triangle and a circle, the mark of the blade's maker. With no threads attached, Truefang is a normal broadsword.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the sword.",
+    "deed": "",
+    "effect": "The sword is Damage Step 6."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +1 bonus to Initiative tests."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Names of the creator and first owner of the sword.",
+    "deed": "",
+    "effect": "The sword is Damage Step 7."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to Initiative tests."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the Name of the sword's last owner.",
+    "deed": "",
+    "effect": "The sword is Damage Step 8."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains +1 Physical Defense"
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must perform a quest to lift a curse from someone and swear a blood oath to do so.",
+    "effect": "The sword is Damage Step 9 and the owner gains +1 to Mystic Armor."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 10 and the owner gains +2 to Mystic Armor."
+   },
+   {
+    "rank": 9,
+    "keyKnowledge": "",
+    "deed": "The owner must seek out the current living heir of the Tarn family and offer to return Truefang to that person. If the heir accepts, the sword continues to bestow its benefits upon the owner, even though that owner is no longer wielding the blade, as long as their thread remains. If the heir finds the owner sufficiently worthy to return the blade to them, the owner can continue to weave their thread.",
+    "effect": "The owner gains the Deadly Bite special maneuver. Deadly Bite (Owner, Truefang): The owner may spend additional successes for 1 Strain per success, causing the sword to glow red, starting at the arrow on the blade. The target takes 2 damage points each round at the beginning of their turn until their injuries are treated (including magical healing), or they die. The damage begins on the following round."
+   },
+   {
+    "rank": 10,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The sword is Damage Step 12."
+   }
+  ],
+  "source": "C238"
+ },
+ {
+  "id": "thread-twilight-staff",
+  "name": "Twilight Staff",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 16,
+  "tier": "Warden",
+  "description": "The staff was created centuries ago by a group of Nethermancers known as the Order of the Silver Twilight. The Order was devoted to exploring the netherworlds and astral space, and their leader wielded the Twilight Staff. In the early days of the Scourge, the Order was destroyed by a Horror Named Thess'a'il. The Order's last grand master, Eolim Belial, used powerful magic to trap his own spirit between life and death so he could protect the secrets of the Order's hidden sanctum as well as its treasures. The Twilight Staff was taken from the sanctum by a fleeing Nethermancer and has passed through the hands of many magicians over the years. However, none have discovered the location of the Order's sanctum, or sought out the spirit of Eolim Belial. Legends and rumors connect possession of the Twilight Staff with the fate of the spirits of the slain Nethermancers, and some fear it may attract the attention of the Horror Thess'a'il as well. The Twilight Staff is 6 feet long, carved from an unknown type of wood, and worn silvery-gray with age and use. Smooth and featureless, the staff is bound and shod in dark iron bands with magical symbols inlaid in silver. When bathed in moonlight, the staff gives off a faint silver glow. With no threads attached, it is a normal quarterstaff.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the staff.",
+    "deed": "",
+    "effect": "The owner gains a +1 bonus to Spellcasting and Effect tests against Horrors, Horror constructs, and undead. At the owner's command, it sheds a silvery light equal to bright moonlight. Though bright enough to see by, the light cannot be used as an offensive weapon."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +2 bonus to Spellcasting and Effect tests against Horrors, Horror constructs, and undead."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Names of all the adepts who have owned the staff and whose sigils are engraved upon it.",
+    "deed": "The owner must travel to the Poison Forest, where the piece of wood for the staff was cut before the Scourge. There, by the light of the full moon, the owner must carve their sigil into an iron band of the staff.",
+    "effect": "The owner can use the Reveal Aura ability as a Simple action. For 2 Strain, the owner can make the astral aura of a target within line of sight visible to others. The owner makes a Spellcasting or PER + thread rank test against the target's Mystic Defense. If successful, the target's aura becomes visible to normal sight for a number of rounds equal to the thread rank."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +3 bonus to Spellcasting and Effect tests against Horrors, Horror constructs, and undead."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must learn the fate of Eolim Belial.",
+    "deed": "",
+    "effect": "If the Reveal Aura ability affects a Horror or Horror construct, anyone who target's their Mystic Defense gains a +2 bonus to the Action test (this does not affect Damage or Effect tests)."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner gains a +5 bonus to Spellcasting and Effect tests against Horrors, Horror constructs, and undead."
+   },
+   {
+    "rank": 7,
+    "keyKnowledge": "",
+    "deed": "The owner must seek out Eolim Belial's ghost and obtain his blessing on the staff; this will permit the owner to perform the ritual of passing the staff on to a worthy successor.",
+    "effect": "The owner can use the Horror Shackle ability as a Standard action. They can temporarily block a Horror's access to astral space. The owner takes 4 Strain and makes a Spellcasting or PER + thread rank test against the Horror's Mystic Defense. If successful, the Horror cannot move into astral space for a number of rounds equal to the thread rank."
+   },
+   {
+    "rank": 8,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The owner can use the Blessed Light ability as a Standard action. For 3 Strain, the owner conjures a ball of light which bathes an area with cool, white light for a number of rounds equal to the thread rank. The area has a radius in yards equal to the thread rank. All Horrors, Horror constructs, and undead attempting to enter this area, or already present when the power is activated, must make a Willpower test against the Mystic Defense of the staff. If successful, they may enter the area, but suffer a -2 penalty to all Action tests. Each additional success on the Willpower test reduces this penalty by 1. If the test is failed, the target must leave the radius for the duration. Any attacks, powers, or spells from Horrors, Horror constructs, or undead outside the area suffer a -2 penalty to all associated tests against targets within the area."
+   }
+  ],
+  "source": "C240"
+ },
+ {
+  "id": "thread-vennas-armor",
+  "name": "Venna's Armor",
+  "type": "Thread Item",
+  "maxThreads": 2,
+  "mysticDefense": 18,
+  "tier": "Master",
+  "description": "Venna's Armor is a set of finely wrought plate mail armor with runes etched on its surfaces. The armor was worn by a female hero named Venna nearly two millennia ago. Lost records leave it uncertain whether she was human or elf. The construction of this armor is somewhat different from the plate mail found in Barsaive. Though the armor looks old, it does not appear worn or damaged. With no threads attached, Venna's Armor is normal plate mail.",
+  "ranks": [
+   {
+    "rank": 1,
+    "keyKnowledge": "The owner must learn the Name of the armor.",
+    "deed": "",
+    "effect": "The armor is Physical Armor 10."
+   },
+   {
+    "rank": 2,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Initiative Penalty 3."
+   },
+   {
+    "rank": 3,
+    "keyKnowledge": "The owner must learn the Name, and either the fate or location, of the Horror who slew Venna.",
+    "deed": "",
+    "effect": "The owner may store a number of Karma points up to the thread rank in the armor. The owner may freely transfer Karma between their normal Karma pool and the armor as a Standard Action and may spend Karma from the armor as if it were in their Karma pool."
+   },
+   {
+    "rank": 4,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Mystic Armor 1."
+   },
+   {
+    "rank": 5,
+    "keyKnowledge": "The owner must find out whether Venna was a human or an elf.",
+    "deed": "",
+    "effect": "The owner may spend 1 additional Karma point on any Action test for which they can normally use Karma. This Karma point must come from those stored in the armor."
+   },
+   {
+    "rank": 6,
+    "keyKnowledge": "",
+    "deed": "",
+    "effect": "The armor is Physical Armor 11."
+   }
+  ],
+  "source": "C242"
+ }
+]

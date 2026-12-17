@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Threadweaver · Earthdawn</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><use href="/favicon.svg#mark" /></svg>
+      <span>Threadweaver</span>
+    </a>
+    <nav class="mainnav">
+      <a href="#/" data-nav="home">Characters</a>
+      <a href="#/library" data-nav="library">Library</a>
+      <a href="#/settings" data-nav="settings">Settings</a>
+    </nav>
+    <div class="topbar-right">
+      <button class="btn ghost small" id="dice-toggle" title="Dice tray (D)">🎲 <span class="lbl">Dice</span></button>
+      <div id="save-status" class="save-status" title=""></div>
+    </div>
+  </header>
+  <main id="app"><div class="loading">Unrolling the scrolls…</div></main>
+  <aside id="dice-tray" class="dice-tray" hidden></aside>
+  <div id="drawer" class="drawer" hidden></div>
+  <div id="modal-root"></div>
+  <div id="toasts" class="toasts"></div>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
