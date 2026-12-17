@@ -1,38 +1,68 @@
 # Threadweaver
 
-A private Earthdawn 4th Edition character manager for your gaming group. It's like SecondStep, but it runs in the browser, keeps every sheet saved in a cloud folder, and updates live when another player changes a character.
+A private Earthdawn 4th Edition character manager for your gaming group. It's like SecondStep, but it runs in your browser, saves every sheet automatically on your own computer, and updates live when another player changes a character.
 
-## Run it
+## Run it on your computer
 
-Requires [Node.js](https://nodejs.org) 18 or newer. There is nothing else to install. `start.bat` also finds Node in `C:\Program Files\nodejs` when it isn't on your PATH. Keep that window open while you play: closing it stops the app.
+### 1. Install Node.js (once)
+
+Download the **LTS** version from https://nodejs.org and install it with the default options. Threadweaver needs Node 18 or newer and nothing else: no `npm install`, no database.
+
+To check that it worked, open PowerShell and run `node --version`. If PowerShell says `node` isn't recognized, that's fine: `start.bat` also looks in `C:\Program Files\nodejs`.
+
+### 2. Start the server
+
+Double-click **`start.bat`** in this folder. A window titled *Threadweaver* opens and prints something like:
 
 ```
-start.bat            (or: node server.js)
+  Threadweaver is running
+  This computer:   http://localhost:3000
+  Your group (LAN): http://192.168.x.x:3000
+  Saving to:       C:\...\threadweaver\saves
 ```
 
-Open http://localhost:3000. The console also prints a LAN address, such as `http://192.168.1.20:3000`. Players on the same network open that address. If Windows Firewall asks, allow Node.js on **private** networks.
+Or, from PowerShell in this folder:
+
+```powershell
+node server.js
+```
+
+If `node` isn't on your PATH, use `& 'C:\Program Files\nodejs\node.exe' server.js` instead.
+
+**Keep that window open while you play.** Closing it, or pressing Ctrl+C in it, stops the app. Your characters are already saved, so nothing is lost when you stop it.
+
+### 3. Open it in your browser
+
+On the same computer, go to **http://localhost:3000** in Chrome, Edge or Firefox, and bookmark it.
+
+* **Other players at the table** can open the `Your group (LAN)` address on their own phone or laptop, as long as they're on the same Wi-Fi. If Windows Firewall asks, allow Node.js on **private** networks. To keep the app on this computer only, set `"host": "127.0.0.1"` in `config.json`.
+* **Port already in use?** Another program is using port 3000. Change `"port"` in `config.json` (e.g. `3001`), restart, and open `http://localhost:3001`.
+* **"Can't reach the Threadweaver server"** in the app means the window from step 2 was closed. Start it again.
+* After updating Threadweaver's files, restart the server and reload the page.
 
 ## Where characters are saved
 
-Every edit is saved about a second after you stop typing, as one JSON file per character:
+Characters are saved **only on this computer**, in the `saves` folder next to `server.js`. Every edit is written about a second after you stop typing, as one JSON file per character:
 
 ```
-<storageDir>/characters/<id>.json     current sheet
-<storageDir>/history/<id>/*.json       earlier versions (at most one per 10 minutes, newest 50 kept)
-<storageDir>/trash/                    deleted characters (restore from Settings)
+saves/characters/<id>.json     current sheet
+saves/history/<id>/*.json       earlier versions (at most one per 10 minutes, newest 50 kept)
+saves/trash/                    deleted characters (restore from Settings)
 ```
 
-`storageDir` defaults to `%USERPROFILE%\OneDrive\Threadweaver`, so OneDrive backs it up and syncs it. If OneDrive isn't present, it falls back to Google Drive, then Dropbox, then `./saves`. You can change the folder in **Settings** (only from the host computer) or in `config.json`.
+* **Back up** by copying the `saves` folder somewhere safe. To move to another computer, copy the whole `threadweaver` folder, including `saves`.
+* `saves/` is listed in `.gitignore`, so characters are never committed to git.
+* To save somewhere else (for example, a OneDrive folder for cloud backup later), change the folder in **Settings** on the host computer, or set `storageDir` in `config.json`. A relative path is relative to this folder. When you change it in Settings, existing characters are copied to the new folder.
 
-If the cloud folder changes (for example, OneDrive syncs an edit made on another PC running Threadweaver), open sheets reload automatically. If two people save the same character at the same moment, the second person is asked which version to keep. The other version is kept in History.
+If a character file changes on disk while the app is open, open sheets reload automatically. If two people save the same character at the same moment, the second person is asked which version to keep. The other version is kept in History.
 
 ## config.json
 
 | key | default | meaning |
 | --- | --- | --- |
 | `port` | 3000 | web port |
-| `host` | 0.0.0.0 | `127.0.0.1` restricts the app to this computer |
-| `storageDir` | OneDrive\Threadweaver | save folder |
+| `host` | 0.0.0.0 | `0.0.0.0` lets players on your network connect; `127.0.0.1` restricts the app to this computer |
+| `storageDir` | saves | save folder (relative to this folder, or a full path) |
 | `groupPassword` | "" | players must enter this password to open the app (set it in Settings) |
 | `historyLimit` | 50 | versions kept per character |
 | `historyIntervalMinutes` | 10 | minimum gap between automatic versions |

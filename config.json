@@ -1,7 +1,7 @@
 {
   "port": 3000,
   "host": "0.0.0.0",
-  "storageDir": "C:\\Users\\jorda\\OneDrive\\Threadweaver",
+  "storageDir": "saves",
   "groupPassword": "",
   "historyLimit": 50,
   "historyIntervalMinutes": 10

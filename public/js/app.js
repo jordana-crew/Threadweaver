@@ -126,10 +126,10 @@ async function renderSettings() {
   app.innerHTML = `<h1>Settings</h1>
     <div class="grid cols-2">
       <div class="panel stack">
-        <h2>Cloud save folder</h2>
-        <p class="muted">Every change is saved automatically to this folder within a second. Put it inside OneDrive, Google Drive or Dropbox and your characters are backed up to the cloud and synced between computers. A version history snapshot is kept every ${status.historyIntervalMinutes} minutes of editing.</p>
+        <h2>Save folder</h2>
+        <p class="muted">Every change is saved automatically to this folder on the host computer within a second. (Point it at a OneDrive, Google Drive or Dropbox folder later if you want a cloud backup.) A version history snapshot is kept every ${status.historyIntervalMinutes} minutes of editing.</p>
         <label class="field">Folder on the host computer<input id="dir" value="${esc(status.storageDir)}" ${status.canConfigure ? '' : 'disabled'}></label>
-        <div class="row">${status.cloud ? '<span class="badge green">☁ Cloud-synced folder</span>' : '<span class="badge red">Local folder only — not backed up to the cloud</span>'}
+        <div class="row">${status.cloud ? '<span class="badge green">☁ Cloud-synced folder</span>' : '<span class="badge">On this computer only</span>'}
           <span class="spacer"></span><button class="btn primary" id="save-dir" ${status.canConfigure ? '' : 'disabled'}>Save folder</button></div>
         ${status.canConfigure ? '<p class="muted small">Existing characters are copied to the new folder.</p>' : '<p class="muted small">Only the computer running the server can change this.</p>'}
       </div>

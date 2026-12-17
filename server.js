@@ -3,8 +3,8 @@
  * Threadweaver — Earthdawn 4E character manager for a private group.
  * Zero dependencies: run with `node server.js` (Node 18+).
  *
- * Characters are saved as JSON files in the configured storage folder. Point that folder at a
- * cloud-synced directory (OneDrive, Google Drive, Dropbox…) and every auto-save goes to the cloud.
+ * Characters are saved as JSON files in the storage folder: by default ./saves next to this file,
+ * on this computer only. (Point storageDir at a synced folder later if you want cloud backup.)
  */
 const http = require('http');
 const fs = require('fs');
@@ -19,13 +19,8 @@ const PUBLIC = path.join(ROOT, 'public');
 const DATA = path.join(ROOT, 'data');
 
 /* ---------------- config ---------------- */
-function defaultStorageDir() {
-  const cloud = process.env.OneDrive || process.env.OneDriveConsumer || process.env.OneDriveCommercial;
-  if (cloud && fs.existsSync(cloud)) return path.join(cloud, 'Threadweaver');
-  for (const p of [path.join(os.homedir(), 'Google Drive', 'My Drive'), 'G:\\My Drive', path.join(os.homedir(), 'Dropbox')])
-    if (fs.existsSync(p)) return path.join(p, 'Threadweaver');
-  return path.join(ROOT, 'saves');
-}
+// Saves stay on this computer. A relative storageDir in config.json is relative to this folder.
+const DEFAULT_STORAGE = 'saves';
 function loadConfig() {
   let cfg = {};
   try {
@@ -34,13 +29,14 @@ function loadConfig() {
   cfg = {
     port: 3000,
     host: '0.0.0.0',
-    storageDir: defaultStorageDir(),
+    storageDir: DEFAULT_STORAGE,
     groupPassword: '',
     historyLimit: 50,
     historyIntervalMinutes: 10,
     ...cfg,
   };
   if (!fs.existsSync(CONFIG_FILE)) fs.writeFileSync(CONFIG_FILE, JSON.stringify(cfg, null, 2));
+  cfg.storageDir = path.resolve(ROOT, cfg.storageDir || DEFAULT_STORAGE);
   return cfg;
 }
 let config = loadConfig();
@@ -247,7 +243,9 @@ const server = http.createServer(async (req, res) => {
         config.storageDir = dir;
       }
       if (typeof body.groupPassword === 'string') config.groupPassword = body.groupPassword;
-      fs.writeFileSync(CONFIG_FILE, JSON.stringify(config, null, 2));
+      const rel = path.relative(ROOT, config.storageDir);
+      const portable = rel && !rel.startsWith('..') && !path.isAbsolute(rel) ? rel.split(path.sep).join('/') : config.storageDir;
+      fs.writeFileSync(CONFIG_FILE, JSON.stringify({ ...config, storageDir: portable }, null, 2));
       ensureDirs();
       watchStorage();
       broadcast('storage', { storageDir: config.storageDir });
