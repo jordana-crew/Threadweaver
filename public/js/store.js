@@ -24,7 +24,7 @@ async function api(path, opts = {}) {
       body: opts.body && typeof opts.body !== 'string' ? JSON.stringify(opts.body) : opts.body,
     });
   } catch {
-    throw new Error(location.protocol === 'file:' ? 'Open Threadweaver through the server (http://localhost:3000), not as a file.' : "Can't reach the Threadweaver server. Is it still running? Start it with start.bat on the host computer.");
+    throw new Error(location.protocol === 'file:' ? 'Open Threadweaver through the server (http://localhost:3000), not as a file.' : "Can't reach the Threadweaver server. Is it still running? Start it again on the host computer (start.bat on Windows, start.command on a Mac).");
   }
   if (res.status === 401) {
     emit('login-required');

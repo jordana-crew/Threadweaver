@@ -4,38 +4,47 @@ A private Earthdawn 4th Edition character manager for your gaming group. It's li
 
 ## Run it on your computer
 
+Threadweaver runs on **Windows** and **macOS** (and Linux). Only the computer that hosts the game needs these steps. Players just open a web address.
+
 ### 1. Install Node.js (once)
 
-Download the **LTS** version from https://nodejs.org and install it with the default options. Threadweaver needs Node 18 or newer and nothing else: no `npm install`, no database.
+Download the **LTS** version from https://nodejs.org and install it with the default options. Threadweaver needs Node 18 or newer and nothing else: no `npm install`, no database. (On a Mac, `brew install node` also works.)
 
-To check that it worked, open PowerShell and run `node --version`. If PowerShell says `node` isn't recognized, that's fine: `start.bat` also looks in `C:\Program Files\nodejs`.
+To check that it worked, run `node --version` in PowerShell (Windows) or Terminal (Mac). If it isn't recognized, that's usually fine: the launchers below also look where the installers put Node.
 
 ### 2. Start the server
 
-Double-click **`start.bat`** in this folder. A window titled *Threadweaver* opens and prints something like:
+**Windows:** double-click **`start.bat`** in this folder.
+
+**Mac:** double-click **`start.command`** in this folder. A Terminal window opens and runs it.
+
+* The first time, macOS may say it "cannot be opened because it is from an unidentified developer". If so, right-click (or Control-click) `start.command`, choose **Open**, then **Open** again. You only need to do this once.
+* If it says you don't have permission, open Terminal in this folder and run `chmod +x start.command` once. (A ZIP download can drop the permission; a `git clone` keeps it.)
+
+The window prints something like:
 
 ```
   Threadweaver is running
   This computer:   http://localhost:3000
   Your group (LAN): http://192.168.x.x:3000
-  Saving to:       C:\...\threadweaver\saves
+  Saving to:       .../threadweaver/saves
 ```
 
-Or, from PowerShell in this folder:
+Or start it yourself from a terminal in this folder, on any system:
 
-```powershell
+```
 node server.js
 ```
 
-If `node` isn't on your PATH, use `& 'C:\Program Files\nodejs\node.exe' server.js` instead.
+On Windows, if `node` isn't on your PATH, use `& 'C:\Program Files\nodejs\node.exe' server.js` instead.
 
-**Keep that window open while you play.** Closing it, or pressing Ctrl+C in it, stops the app. Your characters are already saved, so nothing is lost when you stop it.
+**Keep that window open while you play.** Closing it, or pressing Ctrl+C in it, stops the app. Your characters are already saved, so nothing is lost when you stop it. If you start it a second time by mistake, it tells you it's already running.
 
 ### 3. Open it in your browser
 
-On the same computer, go to **http://localhost:3000** in Chrome, Edge or Firefox, and bookmark it.
+On the same computer, go to **http://localhost:3000** in Chrome, Edge, Firefox or Safari, and bookmark it.
 
-* **Other players at the table** can open the `Your group (LAN)` address on their own phone or laptop, as long as they're on the same Wi-Fi. If Windows Firewall asks, allow Node.js on **private** networks. To keep the app on this computer only, set `"host": "127.0.0.1"` in `config.json`.
+* **Other players at the table** can open the `Your group (LAN)` address on their own phone or laptop, as long as they're on the same Wi-Fi. When a firewall asks about Node.js, allow it: on Windows choose **private** networks; on a Mac click **Allow** when asked whether `node` may accept incoming connections. To keep the app on this computer only, set `"host": "127.0.0.1"` in `config.json`.
 * **Port already in use?** Another program is using port 3000. Change `"port"` in `config.json` (e.g. `3001`), restart, and open `http://localhost:3001`.
 * **"Can't reach the Threadweaver server"** in the app means the window from step 2 was closed. Start it again.
 * After updating Threadweaver's files, restart the server and reload the page.
@@ -77,7 +86,7 @@ On the Characters page, drop a **SecondStep** export (`.json`) or a Threadweaver
 
 `data/*.json` was extracted from your own copies of the *Player's Guide* and *Companion* by `tools/extract.js`. That's 238 talents, 92 skills, 214 spells, 142 knacks, 276 equipment entries, 43 thread items, 15 disciplines and 8 races. This text is copyrighted by its publisher: keep it within your group and don't host the app publicly.
 
-To rebuild the data (needs `pdftotext` from xpdf/poppler on the PATH, e.g. Git Bash's `/ucrt64/bin`):
+To rebuild the data (needs `pdftotext` from xpdf/poppler on the PATH: Git Bash's `/ucrt64/bin` on Windows, `brew install poppler` on a Mac):
 
 ```
 node tools/extract.js "../Earthdawn Player's Guide.pdf" ../430265448-Earthdawn-4E-Companion.pdf

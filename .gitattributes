@@ -1,0 +1,4 @@
+# Mac/Linux launchers must keep Unix line endings; the Windows one keeps CRLF.
+*.command text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
